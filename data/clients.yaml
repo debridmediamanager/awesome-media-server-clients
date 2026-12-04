@@ -7720,6 +7720,25 @@
   description: Personal Android player.
   long_tail: true
 
+- name: Gray
+  url: https://apps.apple.com/app/id6760627274
+  links:
+    site: https://nkvry.com/gray
+  servers: [plex, jellyfin]
+  also: [subsonic]
+  official: false
+  platforms: [ios, ipados, carplay]
+  category: music
+  media: [music]
+  open_source: false
+  price: freemium
+  price_note: Free; Gray Extended subscription or lifetime
+  status: active
+  status_year: 2026
+  aliases: ["Gray: For the Music You Own", Liner]
+  description: Music player for the library you own, with Plex, Jellyfin and Subsonic sources in one app.
+  notes: by NK VRY
+
 - name: Gravity
   url: https://apps.apple.com/us/app/gravity-your-cloud-media-hub/id6813851230
   servers: [jellyfin, emby]

@@ -2,7 +2,7 @@
 
 # CarPlay
 
-Every app in this list that runs on CarPlay. That is 138 apps with 65 for Plex and 104 for Jellyfin and 60 for Emby. Apps for more than one server count once per server. The legend is in [README.md](../README.md#legend) and every other platform is in [PLATFORMS.md](../PLATFORMS.md).
+Every app in this list that runs on CarPlay. That is 139 apps with 66 for Plex and 105 for Jellyfin and 60 for Emby. Apps for more than one server count once per server. The legend is in [README.md](../README.md#legend) and every other platform is in [PLATFORMS.md](../PLATFORMS.md).
 
 > **Want these apps to play straight from debrid or Usenet?** [rex](https://rex.debridmediamanager.com/) and [zurg](https://zurg.debridmediamanager.com/) are made by the team that keeps this list. [See what they do.](../README.md#from-the-maintainers)
 
@@ -80,6 +80,7 @@ Every app in this list that runs on CarPlay. That is 138 apps with 65 for Plex a
 - [Flacbox](https://apps.apple.com/us/app/flacbox-hi-res-music-player/id1097564256) - Hi-res lossless music player with an equalizer, streaming from NAS or cloud and offline saving. `Plex` `Jellyfin` `Emby` `+Subsonic` · `macOS` `iOS` `iPadOS` `CarPlay` · `Free` · [App Store](https://apps.apple.com/ru/app/flacbox/id1594027432)
 - [Flex Music](https://apps.apple.com/us/app/flex-music-player/id6795259400) - Plex music player and playlist manager with offline downloads, ratings sync and synced lyrics. `Plex` · `iOS` `iPadOS` `CarPlay` `watchOS` · `Freemium`
 - [Fluffin](https://github.com/RousseAddict/fluffin) - CarPlay-compatible audio player. `Jellyfin` · `Android` `iOS` `CarPlay` · `Open source` `Free`
+- [Gray](https://apps.apple.com/app/id6760627274) - Music player for the library you own, with Plex, Jellyfin and Subsonic sources in one app. `Plex` `Jellyfin` `+Subsonic` · `iOS` `iPadOS` `CarPlay` · `Freemium` · [Website](https://nkvry.com/gray)
 - [Hathor Player](https://apps.apple.com/us/app/hathor-player/id6821212497) - iPhone music player with CarPlay. `Plex` · `iOS` `CarPlay` · `Freemium` `Beta` · [Info](https://www.reddit.com/r/plexamp/comments/1x4knyv/not_just_another_plexamp_alternative_hathor_turns/)
 - [Headroom](https://headroommusic.app/) - Music, audiobook and podcast player with a 32-band EQ and casting. `Plex` `Jellyfin` `Emby` `+Subsonic` `+Audiobookshelf` · `Android` `iOS` `iPadOS` `CarPlay` `Android Auto` · `Beta`
 - [HiFier](https://apps.apple.com/us/app/hifier-hifi-music-player/id6740998246) - Hi-fi music player for Jellyfin and Emby libraries, with ads that extend free usage time. `Jellyfin` `Emby` · `iOS` `iPadOS` `CarPlay` · `Freemium`

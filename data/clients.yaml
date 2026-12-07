@@ -13146,6 +13146,21 @@
   description: VLC-powered IPTV player with a programme guide and global search.
   notes: by Jose Daniel Exposito Marco. Spanish-language listing; also reads Emby and Jellyfin.
 
+- name: Kinefin
+  url: https://github.com/the-beper/Kinefin
+  servers: [jellyfin]
+  official: false
+  platforms: [linux]
+  category: player
+  media: [video]
+  open_source: true
+  license: GPL-3.0
+  price: free
+  status: active
+  status_year: 2026
+  description: Native KDE Plasma client on Qt 6 and libmpv, with offline downloads, Google Cast, DLNA and SyncPlay.
+  notes: Needs Plasma on Wayland. Flatpak from its own signed repository (x86_64, aarch64) and an AppImage (x86_64); not on Flathub yet. Movies and TV shows only.
+
 - name: Kinema
   url: https://github.com/evropiani/Kinema
   servers: [jellyfin]

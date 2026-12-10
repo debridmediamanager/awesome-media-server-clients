@@ -2,7 +2,7 @@
 
 # CLI
 
-Every app in this list that runs on CLI. That is 76 apps with 30 for Plex and 49 for Jellyfin and 8 for Emby. Apps for more than one server count once per server. The legend is in [README.md](../README.md#legend) and every other platform is in [PLATFORMS.md](../PLATFORMS.md).
+Every app in this list that runs on CLI. That is 75 apps with 30 for Plex and 49 for Jellyfin and 7 for Emby. Apps for more than one server count once per server. The legend is in [README.md](../README.md#legend) and every other platform is in [PLATFORMS.md](../PLATFORMS.md).
 
 > **Want these apps to play straight from debrid or Usenet?** [rex](https://rex.debridmediamanager.com/) and [zurg](https://zurg.debridmediamanager.com/) are made by the team that keeps this list. [See what they do.](../README.md#from-the-maintainers)
 
@@ -48,7 +48,6 @@ Every app in this list that runs on CLI. That is 76 apps with 30 for Plex and 49
 - [pseudo-channel](https://github.com/justinemter/pseudo-channel) - Self-hosted generator that plays the library as linear channels on existing players. `Plex` · `CLI` · `GPL-3.0` `Stale 2022`
 - [Puddler-RS](https://github.com/Vernoxvernax/Puddler-RS) - Terminal client that plays media in mpv. `Plex` `Jellyfin` `Emby` · `CLI` · `MIT` · [Source (Python)](https://github.com/Vernoxvernax/Puddler)
 - [quaintdev/jellycli](https://github.com/quaintdev/jellycli) - Command-line client. `Jellyfin` · `CLI` · `MIT` `Free` `Stale 2025`
-- [Remby](https://github.com/qtxie/remby) - Terminal UI client that plays through mpv. `Emby` · `CLI` · `MIT` `Free`
 - [SuperCoolPencil/cue](https://github.com/SuperCoolPencil/cue) - Terminal client forked from kino for browsing and playing media. `Plex` `Jellyfin` · `CLI` · `MIT` `Free`
 - [tsplay](https://github.com/28allday/tsplay) - Terminal player for Omarchy and Arch Linux. `Jellyfin` · `CLI` · `Open source` `Free`
 - [tuifin](https://github.com/crossatko/tuifin) - Terminal UI frontend. `Jellyfin` · `CLI` · `MIT` `Free`

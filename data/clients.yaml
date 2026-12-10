@@ -2810,7 +2810,6 @@
   distinct: true
 
 - name: CarTV (Lyntra)
-  url: https://apps.apple.com/us/app/cartv-m3u-iptv-player-cast/id6800211040
   servers: [jellyfin, emby]
   also: [iptv]
   official: false
@@ -2819,7 +2818,7 @@
   media: [live-tv, video]
   open_source: false
   price: free
-  status: active
+  status: discontinued
   status_year: 2026
   aliases: [CarTV - M3U IPTV Player & Cast]
   description: M3U playlist player with iPhone screen mirroring to the car display, for use when parked.
@@ -4770,8 +4769,6 @@
 
 - name: Eclipse Music
   url: https://eclipsemusic.app
-  links:
-    testflight: https://testflight.apple.com/join/GQvWjTWT
   servers: [plex]
   official: false
   platforms: [web, android, ipados, carplay, windows, ios, android-auto, macos, android-tv, fire-tv]
@@ -6139,18 +6136,19 @@
   description: Mac video player for local files, cloud storage, NAS and media servers, with offline playback and an equalizer.
   notes: by EVERAPPZ SL; Mac App Store listing
 
-- name: ExoCinema
-  url: https://github.com/UhhErix/ExoCinema
+- name: Exo Cinema
+  url: https://github.com/UhhErix/Exo-Cinema
   servers: [jellyfin]
   official: false
   platforms: [windows]
   category: player
   media: [video]
   open_source: true
-  license: other
+  license: MIT
   price: free
   status: active
   status_year: 2026
+  aliases: [ExoCinema]
   description: Windows 11 client with a native mpv player.
 
 - name: Extify
@@ -8058,7 +8056,6 @@
   description: Picks titles across servers and sends them to a TV.
 
 - name: Hestia
-  url: https://github.com/bybrooklyn/Hestia
   servers: [jellyfin]
   official: false
   platforms: [web, windows, macos, linux]
@@ -8067,10 +8064,10 @@
   open_source: true
   license: GPL-3.0
   price: free
-  status: active
+  status: discontinued
   status_year: 2026
   description: Web client built on Jellyfin Vue.
-  notes: fork of jellyfin/jellyfin-vue. Latest release is a Tauri snapshot.
+  notes: fork of jellyfin/jellyfin-vue.
 
 - name: Hevyfin
   url: https://github.com/NickHemeryckeHevan/Hevyfin
@@ -9625,7 +9622,6 @@
   distinct: true
 
 - name: Jellydroid (charlie-niekirk)
-  url: https://github.com/charlie-niekirk/JellyDroid
   servers: [jellyfin]
   official: false
   platforms: [android]
@@ -9634,8 +9630,8 @@
   open_source: true
   license: GPL-3.0
   price: free
-  status: stale
-  status_year: 2025
+  status: discontinued
+  status_year: 2026
   description: Android client.
   notes: charlie-niekirk/JellyDroid; not the same app as chrisharrington/jellydroid.
   long_tail: true
@@ -16281,7 +16277,6 @@
   notes: Repo Bulma1337/musify (several unrelated apps share the name). Platform not stated.
 
 - name: Musifyn
-  url: https://github.com/0x80070006/Musifyn
   servers: [jellyfin]
   official: false
   platforms: [android]
@@ -16290,7 +16285,7 @@
   open_source: true
   license: MIT
   price: free
-  status: active
+  status: discontinued
   status_year: 2026
   description: Flutter music client for Android.
 
@@ -16746,20 +16741,18 @@
   notes: by Nenad Jokic.
 
 - name: NaviTunes
-  url: https://github.com/rndllb/NaviTunes
+  url: https://apps.apple.com/us/app/navitunes/id6804545601
   servers: [jellyfin]
   also: [subsonic]
   official: false
-  platforms: [ios, ipados]
+  platforms: [ios, ipados, carplay]
   category: music
   media: [music]
-  open_source: true
+  open_source: null
   price: free
   status: active
   status_year: 2026
-  description: Apple Music-style music client.
-  notes: Platform not stated.
-  long_tail: true
+  description: Music player for Navidrome and Jellyfin libraries.
 
 - name: Nebula Player
   url: https://github.com/NotTimm/NebulaPlayer
@@ -17287,7 +17280,6 @@
   description: Thin desktop client that offers both web-based and mpv playback.
 
 - name: NonSpecific44/platter
-  url: https://github.com/NonSpecific44/platter
   servers: [plex]
   official: false
   platforms: [linux, android]
@@ -17296,7 +17288,7 @@
   open_source: true
   license: MIT
   price: free
-  status: active
+  status: discontinued
   status_year: 2026
   description: Plex music player for Linux and Android.
 
@@ -17814,7 +17806,7 @@
   description: Web audiobook player for Plex.
 
 - name: OopsPlayer
-  url: https://apps.apple.com/us/app/oopsplayer/id6758075545
+  url: https://apps.apple.com/us/app/oopsplayer-media-player/id6758075545
   servers: [plex, jellyfin, emby]
   also: [smb, webdav, cloud, iptv]
   official: false
@@ -18150,7 +18142,6 @@
   description: Android TV and Fire TV client.
 
 - name: Palcia
-  url: https://github.com/jxstn0501/pelagicaplusFORK
   servers: [jellyfin]
   official: false
   platforms: [web]
@@ -18159,7 +18150,7 @@
   open_source: true
   license: GPL-3.0
   price: free
-  status: active
+  status: discontinued
   status_year: 2026
   aliases: [pelagicaplusFORK]
   description: Fork of Pelagica Plus.
@@ -20961,7 +20952,6 @@
   notes: by Benjamin de Waal Malefijt.
 
 - name: Popvee
-  url: https://apps.apple.com/us/app/popvee-ai-media-player/id6784186034
   servers: [jellyfin, emby]
   also: [local, smb, ftp, webdav, cloud]
   official: false
@@ -20970,7 +20960,7 @@
   media: [video]
   open_source: false
   price: free
-  status: active
+  status: discontinued
   status_year: 2026
   aliases: ['Popvee: AI Media Player']
   description: Mac media library for local folders, NAS, cloud drives and servers, with Dolby Vision and AI subtitles.
@@ -21918,7 +21908,6 @@
   description: Browser TV front end for a Linux box on the television, with live channels and request integration.
 
 - name: Remby
-  url: https://github.com/qtxie/remby
   servers: [emby]
   official: false
   platforms: [cli]
@@ -21927,7 +21916,7 @@
   open_source: true
   license: MIT
   price: free
-  status: active
+  status: discontinued
   status_year: 2026
   description: Terminal UI client that plays through mpv.
 
@@ -25798,7 +25787,6 @@
   notes: by MIN CHI YANG; Traditional Chinese listing; Apple Watch remote control
 
 - name: Vanta
-  url: https://github.com/SlowlyTz/Vanta
   servers: [jellyfin]
   official: false
   platforms: [web]
@@ -25806,7 +25794,7 @@
   media: [video]
   open_source: true
   price: free
-  status: active
+  status: discontinued
   status_year: 2026
   description: Self-hosted web client with its own player, watch parties and a TV mode.
 

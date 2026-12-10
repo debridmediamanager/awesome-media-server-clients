@@ -10,7 +10,7 @@ Smaller Plex and Jellyfin and Emby clients. They live only on GitHub with no rel
 
 - [Cross-platform](#cross-platform) (48)
 - [Android, Android TV and HarmonyOS](#android-android-tv-and-harmonyos) (62)
-- [Apple platforms](#apple-platforms) (58)
+- [Apple platforms](#apple-platforms) (57)
 - [Desktop](#desktop) (73)
 - [Web](#web) (76)
 - [Consoles and homebrew](#consoles-and-homebrew) (15)
@@ -100,7 +100,7 @@ Smaller Plex and Jellyfin and Emby clients. They live only on GitHub with no rel
 - [GPlayerX](https://github.com/FlowerC882999/GplayerX-Project) - Personal Android player. `Emby` · `Android` · `Open source` `Free`
 - [Homura TV](https://github.com/alicegay/homura-tv) - Android TV client for Jellyfin. `Jellyfin` · `Android TV` · `Open source` `Free`
 - [JBreakTV](https://github.com/BlackstormFirst/jBreakTV) - Android TV client. `Jellyfin` · `Android TV` `Fire TV` · `GPL-2.0` `Free`
-- [Jellydroid (charlie-niekirk)](https://github.com/charlie-niekirk/JellyDroid) - Android client. `Jellyfin` · `Android` · `GPL-3.0` `Free` `Stale 2025`
+- Jellydroid (charlie-niekirk) - Android client. `Jellyfin` · `Android` · `GPL-3.0` `Free` `Ended 2026`
 - [jellyfin-android-client](https://github.com/Swackles/jellyfin-android-client) - Work-in-progress native Android client. `Jellyfin` · `Android` · `Open source` `Free` `Beta`
 - [jellyfin-cordova](https://github.com/danielveigasilva/jellyfin-cordova) - Cordova-based mobile client. `Jellyfin` · `Android` · `Open source` `Free` `Stale 2025`
 - [jellyfin_local_mirror](https://github.com/Asion001/jellyfin_local_mirror) - Android app that syncs a remote library to local storage. `Jellyfin` · `Android` · `MIT` `Free`
@@ -175,7 +175,6 @@ Smaller Plex and Jellyfin and Emby clients. They live only on GitHub with no rel
 - [Medusic](https://github.com/lyarenei/Medusic) - Music player. `Jellyfin` · `iOS` `iPadOS` · `Open source` `Ended 2024`
 - [MyEmbyClient](https://github.com/mikeooye/MyEmbyClient) - iOS client. `Emby` · `iOS` · `Apache-2.0` `Free`
 - [Naqafin Apple](https://github.com/naqadata/naqafin-apple) - Apple-device client forked from the official Jellyfin Apple app. `Jellyfin` · `iOS` `iPadOS` `tvOS` · `MPL-2.0` `Free`
-- [NaviTunes](https://github.com/rndllb/NaviTunes) - Apple Music-style music client. `Jellyfin` `+Subsonic` · `iOS` `iPadOS` · `Open source` `Free`
 - [Nellyfin](https://github.com/angelsbrood/Nellyfin) - Apple TV client. `Jellyfin` · `tvOS` · `Open source` `Free`
 - [own.audio for Jellyfin](https://github.com/own-audio/jelly-ios) - Native iOS music player. `Jellyfin` · `iOS` · `MPL-2.0` `Free` `Ended 2026`
 - [pelies](https://github.com/chasecheney/pelies) - Plex player for Apple TV. `Plex` · `macOS` `tvOS` · `Open source` `Free`
@@ -326,7 +325,7 @@ Smaller Plex and Jellyfin and Emby clients. They live only on GitHub with no rel
 - [NSFin](https://github.com/nandoscarpa/nsFIN) - Configurable Jellyfin web front end. `Jellyfin` · `Web` · `GPL-3.0` `Free`
 - [obsidian](https://github.com/ViperJooy/obsidian) - Alternative web UI for Emby. `Emby` · `Web` · `Open source`
 - [Overfin](https://github.com/Overfin/web) - Web client for browsing and playing your library. `Jellyfin` · `Web` · `MIT` `Free`
-- [Palcia](https://github.com/jxstn0501/pelagicaplusFORK) - Fork of Pelagica Plus. `Jellyfin` · `Web` · `GPL-3.0` `Free`
+- Palcia - Fork of Pelagica Plus. `Jellyfin` · `Web` · `GPL-3.0` `Free` `Ended 2026`
 - [Partyfin](https://github.com/GibbysGoods/Partyfin) - Web player for listening to music together. `Jellyfin` · `Web` · `Open source` `Free` `Stale 2025`
 - [Pazora](https://github.com/jayasuryapazhani/pazora) - Next.js progressive web app for Jellyfin. `Jellyfin` · `Web` · `Open source` `Free`
 - [Pico](https://github.com/daannte/pico) - Minimalist Next.js Jellyfin front end, archived. `Jellyfin` · `Web` · `Open source` `Free` `Ended 2025`

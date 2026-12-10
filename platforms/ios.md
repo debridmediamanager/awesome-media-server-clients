@@ -2,7 +2,7 @@
 
 # iOS
 
-Every app in this list that runs on iOS. That is 582 apps with 261 for Plex and 441 for Jellyfin and 256 for Emby. Apps for more than one server count once per server. The legend is in [README.md](../README.md#legend) and every other platform is in [PLATFORMS.md](../PLATFORMS.md).
+Every app in this list that runs on iOS. That is 583 apps with 262 for Plex and 442 for Jellyfin and 257 for Emby. Apps for more than one server count once per server. The legend is in [README.md](../README.md#legend) and every other platform is in [PLATFORMS.md](../PLATFORMS.md).
 
 > **Want these apps to play straight from debrid or Usenet?** [rex](https://rex.debridmediamanager.com/) and [zurg](https://zurg.debridmediamanager.com/) are made by the team that keeps this list. [See what they do.](../README.md#from-the-maintainers)
 
@@ -205,6 +205,7 @@ Every app in this list that runs on iOS. That is 582 apps with 261 for Plex and 
 - [Livedio](https://apps.apple.com/us/app/livedio-m3u-video-player/id6788334969) - Video player that gathers M3U playlists, drives, media servers and cloud folders in one library. `Jellyfin` `Emby` `+IPTV` · `macOS` `iOS` `iPadOS` `tvOS` `CarPlay` · `Free`
 - [LiveFin](https://github.com/LiveFin/LiveFin) - Live TV-only client for iPhone, iPad and Apple Watch. `Jellyfin` · `iOS` `iPadOS` `watchOS` · `GPL-3.0` · [App Store](https://apps.apple.com/app/id6748318433)
 - [LocalCast](https://apps.apple.com/us/app/localcast-cast-to-tv/id969804264) - Casting app that sends videos, music and photos from phone, NAS, cloud or a server to smart TVs and DLNA. `Plex` `+IPTV` · `iOS` `iPadOS` `tvOS` · `Free`
+- [Lumière](https://lumiere.artsvit.com/) - Player for personal movies, TV shows, and music, with support for shared network folders. `Plex` `Jellyfin` `Emby` · `macOS` `iOS` `iPadOS` `tvOS` · `Freemium` · [App Store](https://apps.apple.com/app/id6830332402?platform=tv)
 - [Lunafin](https://apps.apple.com/us/app/lunafin-movie-tv-player/id6824120703) - Jellyfin player for films, shows, music and audiobooks with a Watchlist, 4K HDR and Dolby Vision. `Jellyfin` · `macOS` `iOS` `iPadOS` `tvOS` · `Freemium`
 - [Lura CarMode](https://apps.apple.com/us/app/lura-carmode/id6779367108) - File manager and media player with a car mode for local files, IPTV and Jellyfin or Emby libraries. `Jellyfin` `Emby` `+IPTV` · `iOS` `CarPlay` · `Free`
 - [LUX Video Player](https://apps.apple.com/us/app/lux-video-player-hd-media/id6762520464) - Video player for HD and 4K files with offline storage and network streaming on iPhone, iPad and Apple TV. `Plex` `Jellyfin` `Emby` · `iOS` `iPadOS` `tvOS` · `Free`

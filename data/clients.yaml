@@ -14135,6 +14135,21 @@
   description: Podcast and audiobook player whose sleep timer fades into sleep sounds; a paid tier adds more.
   notes: by Corey FELDMAN
 
+- name: Lumière
+  url: https://lumiere.artsvit.com/
+  links:
+    appstore: https://apps.apple.com/app/id6830332402?platform=tv
+  servers: [plex, jellyfin, emby]
+  official: false
+  platforms: [ios, ipados, macos, tvos]
+  category: player
+  media: [video, music]
+  open_source: null
+  price: freemium
+  status: active
+  status_year: 2026
+  description: Player for personal movies, TV shows, and music, with support for shared network folders.
+
 - name: Luma (carelessty)
   url: https://github.com/carelessty/luma
   servers: [emby]

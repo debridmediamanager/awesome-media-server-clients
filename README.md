@@ -1,7 +1,7 @@
 # Awesome Media Server Clients [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 Every app that plays from a [Plex](https://www.plex.tv/) [Jellyfin](https://jellyfin.org/) or [Emby](https://emby.media/)
-server. Phones TVs desktops browsers consoles and more. The list includes official apps and 1,801 third-party
+server. Phones TVs desktops browsers consoles and more. The list includes official apps and 1,802 third-party
 ones from polished store apps to small open-source projects.
 
 > **Want these apps to play straight from debrid or Usenet?** [rex](https://rex.debridmediamanager.com/) and [zurg](https://zurg.debridmediamanager.com/) are made by the team that keeps this list. [See what they do.](#from-the-maintainers)
@@ -304,6 +304,7 @@ Video and general clients that play from two or all three servers.
 - [Lenna](https://apps.apple.com/us/app/lenna-video-library-player/id6502967807) - iPhone, iPad and Apple TV video library player. `Jellyfin` `Emby` · `iOS` `iPadOS` `tvOS` · `Free`
 - [LeyTV](https://apps.apple.com/us/app/leytv-iptv-media-player/id6815275073) - iPhone video app that plays on CarPlay screens. `Plex` `Jellyfin` `Emby` `+IPTV` · `iOS` `iPadOS` `CarPlay` · `Freemium` `Beta` · [Info](https://www.reddit.com/r/CarPlay/comments/1xmeapt/works_with_272_i_made_a_carplay_video_app_that/)
 - [Livedio](https://apps.apple.com/us/app/livedio-m3u-video-player/id6788334969) - Video player that gathers M3U playlists, drives, media servers and cloud folders in one library. `Jellyfin` `Emby` `+IPTV` · `macOS` `iOS` `iPadOS` `tvOS` `CarPlay` · `Free`
+- [Lumière](https://lumiere.artsvit.com/) - Player for personal movies, TV shows, and music, with support for shared network folders. `Plex` `Jellyfin` `Emby` · `macOS` `iOS` `iPadOS` `tvOS` · `Freemium` · [App Store](https://apps.apple.com/app/id6830332402?platform=tv)
 - [Lura CarMode](https://apps.apple.com/us/app/lura-carmode/id6779367108) - File manager and media player with a car mode for local files, IPTV and Jellyfin or Emby libraries. `Jellyfin` `Emby` `+IPTV` · `iOS` `CarPlay` · `Free`
 - [LUX Video Player](https://apps.apple.com/us/app/lux-video-player-hd-media/id6762520464) - Video player for HD and 4K files with offline storage and network streaming on iPhone, iPad and Apple TV. `Plex` `Jellyfin` `Emby` · `iOS` `iPadOS` `tvOS` · `Free`
 - [MediaOne Player](https://apps.apple.com/us/app/mediaone-player/id6755380271) - All-in-one video player for local files, cloud storage, network shares and media servers. `Jellyfin` `Emby` · `iOS` `iPadOS` · `Free`

@@ -1,7 +1,7 @@
 # Awesome Media Server Clients [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 Every app that plays from a [Plex](https://www.plex.tv/) [Jellyfin](https://jellyfin.org/) or [Emby](https://emby.media/)
-server. Phones TVs desktops browsers consoles and more. The list includes official apps and 1,801 third-party
+server. Phones TVs desktops browsers consoles and more. The list includes official apps and 1,804 third-party
 ones from polished store apps to small open-source projects.
 
 > **Want these apps to play straight from debrid or Usenet?** [rex](https://rex.debridmediamanager.com/) and [zurg](https://zurg.debridmediamanager.com/) are made by the team that keeps this list. [See what they do.](#from-the-maintainers)
@@ -1317,6 +1317,9 @@ Apps for consoles and headsets and cars and watches. Also TV systems and Kodi an
 - [decky-plex-audiobooks](https://github.com/indyjamesb/decky-plex-audiobooks) - Steam Deck Decky plugin for listening to audiobooks. `Plex` · `Steam Deck` · `MIT`
 - [DualPlex](https://github.com/thoughts3rased/DualPlex) - Nintendo 3DS homebrew music player. `Plex` · `3DS` · `Open source`
 - [Emby5](https://github.com/bornaradusin/Emby5) - Native app for jailbroken PS5 with hardware H.264/HEVC decoding and HDR. `Jellyfin` `Emby` · `PS5` · `GPL-3.0` `Free`
+- [Flick for Emby](https://apps.microsoft.com/detail/9N1FVS0LVTRH) - Xbox player with local server discovery, code sign-in and episode resume. `Emby` · `Xbox` · `Paid`
+- [Flick for Jellyfin](https://apps.microsoft.com/detail/9N73Q9BP892Q) - Xbox player with server discovery, Quick Connect and episode resume. `Jellyfin` · `Xbox` · `Paid`
+- [Flick for Plex (Xbox)](https://apps.microsoft.com/detail/9N4JQD09NWCK) - Xbox player for a personal film and TV library with code sign-in and subtitle controls. `Plex` · `Xbox` · `Paid`
 - [Gelatinarm](https://github.com/gitman-101111/gelatinarm) - Native Xbox media client. `Jellyfin` · `Xbox` · `MIT` `Free`
 - [Jelly3DS](https://github.com/DarthTigerson/Jelly3DS) - Work-in-progress app for the 3DS and New 3DS. `Jellyfin` · `3DS` · `Open source` `Free` `Beta`
 - [Jelly5](https://github.com/02dnot/Jelly5) - Native app for jailbroken PS5 with hardware-decoded 4K HDR. `Jellyfin` `Emby` · `PS5` · `GPL-3.0` `Free`

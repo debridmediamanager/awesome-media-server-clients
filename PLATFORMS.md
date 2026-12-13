@@ -13,7 +13,7 @@ Every listed app grouped by the platform it runs on. Letters after a name show i
 - Android: [Android](#android-365) · [HarmonyOS](#harmonyos-24) · [Android TV](#android-tv-213) · [Fire TV](#fire-tv-62)
 - Apple: [iOS](#ios-582) · [iPadOS](#ipados-442) · [tvOS](#tvos-256)
 - TV: [Vega OS](#vega-os-7) · [Roku](#roku-17) · [webOS](#webos-36) · [Tizen](#tizen-26) · [VIDAA](#vidaa-3) · [Vizio](#vizio-1) · [Titan OS](#titan-os-1) · [Enigma2](#enigma2-3) · [Other TV](#other-tv-12) · [Chromecast](#chromecast-3)
-- Consoles: [Xbox](#xbox-17) · [Xbox 360](#xbox-360-3) · [Original Xbox](#original-xbox-3) · [PS2](#ps2-3) · [PS3](#ps3-3) · [PS4](#ps4-7) · [PS5](#ps5-7) · [PS Vita](#ps-vita-3) · [PSP](#psp-2) · [Switch](#switch-6) · [Wii](#wii-1) · [Wii U](#wii-u-2) · [3DS](#3ds-7) · [Retro handheld](#retro-handheld-10) · [MiSTer](#mister-7) · [Playdate](#playdate-1) · [Steam Deck](#steam-deck-7)
+- Consoles: [Xbox](#xbox-20) · [Xbox 360](#xbox-360-3) · [Original Xbox](#original-xbox-3) · [PS2](#ps2-3) · [PS3](#ps3-3) · [PS4](#ps4-7) · [PS5](#ps5-7) · [PS Vita](#ps-vita-3) · [PSP](#psp-2) · [Switch](#switch-6) · [Wii](#wii-1) · [Wii U](#wii-u-2) · [3DS](#3ds-7) · [Retro handheld](#retro-handheld-10) · [MiSTer](#mister-7) · [Playdate](#playdate-1) · [Steam Deck](#steam-deck-7)
 - VR and XR: [Quest](#quest-15) · [Pico](#pico-4) · [PC VR](#pc-vr-6) · [visionOS](#visionos-35) · [Smart glasses](#smart-glasses-3)
 - Car: [CarPlay](#carplay-139) · [Android Auto](#android-auto-74) · [Android Automotive](#android-automotive-10) · [Tesla](#tesla-6)
 - Watch: [watchOS](#watchos-64) · [Wear OS](#wear-os-7) · [Garmin](#garmin-2)
@@ -212,11 +212,11 @@ Every listed app grouped by the platform it runs on. Letters after a name show i
 
 **Video and general:** [Emby for Chromecast](https://emby.media/emby-for-chromecast.html) E\* · [Jellyfin for Chromecast](https://github.com/jellyfin/jellyfin-chromecast) J\* · [Plex](https://www.plex.tv/apps-devices/) P\*
 
-## Xbox (17)
+## Xbox (20)
 
 [Full Xbox entries with tags and store links](platforms/xbox.md)
 
-**Video and general:** [Emby for Windows and Xbox](https://emby.media/emby-for-windows.html) E\* · [Gelatinarm](https://github.com/gitman-101111/gelatinarm) J · [iPlay](https://github.com/saltpi/iPlay) JE · [IPTV Fluent](https://apps.microsoft.com/detail/9pkmdlwbc8zj) JE · [JellyBox](https://github.com/dfederm/JellyBox) J · [JellyBox (JamesDearlove)](https://github.com/JamesDearlove/JellyBox) J · [jellyfin-client-uwp](https://github.com/ujvarigergo1/jellyfin-client-uwp) J · [Jellyfin for Xbox](https://github.com/jellyfin/jellyfin-xbox) J\* · [Jellyfin.UWP](https://github.com/senbeiwabaka/Jellyfin.UWP) J · [JellyShell](https://github.com/DmytroKhrishu/jellyshell) J · [memefarmerr/xfin](https://github.com/memefarmerr/xfin) J · [Moonfin](https://github.com/Moonfin-Client/Moonfin-Core) PJE · [Noira Player](https://github.com/p0page/noira-player) E · [Plex](https://www.plex.tv/apps-devices/) P\* · [Vivid Player](https://apps.microsoft.com/detail/9pf8wt09d2nt) PJE · [Vupl](https://vupl.stream/) PJ
+**Video and general:** [Emby for Windows and Xbox](https://emby.media/emby-for-windows.html) E\* · [Flick for Emby](https://apps.microsoft.com/detail/9N1FVS0LVTRH) E · [Flick for Jellyfin](https://apps.microsoft.com/detail/9N73Q9BP892Q) J · [Flick for Plex (Xbox)](https://apps.microsoft.com/detail/9N4JQD09NWCK) P · [Gelatinarm](https://github.com/gitman-101111/gelatinarm) J · [iPlay](https://github.com/saltpi/iPlay) JE · [IPTV Fluent](https://apps.microsoft.com/detail/9pkmdlwbc8zj) JE · [JellyBox](https://github.com/dfederm/JellyBox) J · [JellyBox (JamesDearlove)](https://github.com/JamesDearlove/JellyBox) J · [jellyfin-client-uwp](https://github.com/ujvarigergo1/jellyfin-client-uwp) J · [Jellyfin for Xbox](https://github.com/jellyfin/jellyfin-xbox) J\* · [Jellyfin.UWP](https://github.com/senbeiwabaka/Jellyfin.UWP) J · [JellyShell](https://github.com/DmytroKhrishu/jellyshell) J · [memefarmerr/xfin](https://github.com/memefarmerr/xfin) J · [Moonfin](https://github.com/Moonfin-Client/Moonfin-Core) PJE · [Noira Player](https://github.com/p0page/noira-player) E · [Plex](https://www.plex.tv/apps-devices/) P\* · [Vivid Player](https://apps.microsoft.com/detail/9pf8wt09d2nt) PJE · [Vupl](https://vupl.stream/) PJ
 
 **Music:** [Lanternfish](https://github.com/TheTriviali/lanternfish) JE
 

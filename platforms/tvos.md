@@ -2,7 +2,7 @@
 
 # tvOS
 
-Every app in this list that runs on tvOS. That is 256 apps with 138 for Plex and 196 for Jellyfin and 123 for Emby. Apps for more than one server count once per server. The legend is in [README.md](../README.md#legend) and every other platform is in [PLATFORMS.md](../PLATFORMS.md).
+Every app in this list that runs on tvOS. That is 257 apps with 139 for Plex and 197 for Jellyfin and 124 for Emby. Apps for more than one server count once per server. The legend is in [README.md](../README.md#legend) and every other platform is in [PLATFORMS.md](../PLATFORMS.md).
 
 > **Want these apps to play straight from debrid or Usenet?** [rex](https://rex.debridmediamanager.com/) and [zurg](https://zurg.debridmediamanager.com/) are made by the team that keeps this list. [See what they do.](../README.md#from-the-maintainers)
 
@@ -191,6 +191,7 @@ Every app in this list that runs on tvOS. That is 256 apps with 138 for Plex and
 - [Sodalite](https://apps.apple.com/us/app/sodalite/id6764418563) - Jellyfin player with Live TV and Seerr requests, direct play for wide codec support and HDR. `Jellyfin` · `iOS` `iPadOS` `tvOS` · `Free` · [Source](https://github.com/superuser404notfound/Sodalite) · [TestFlight](https://testflight.apple.com/join/nWeQzmBX)
 - [Sofafin (McSon2)](https://github.com/McSon2/Sofafin) - Native Apple TV client. `Jellyfin` · `tvOS` · `MIT` `Free`
 - [Spectati](https://apps.apple.com/app/id6767241047) - Apple-platform player for media servers and IPTV. `Plex` `Jellyfin` `Emby` `+IPTV` · `macOS` `iOS` `iPadOS` `tvOS` · `Freemium`
+- [SpiteTV](https://apps.apple.com/us/app/spitetv-retro-channel-guide/id6838958021) - Apple TV app that sorts a library into up to 181 cable-style channels with a scrolling program guide. `Plex` `Jellyfin` `Emby` · `tvOS` · `Free` · [Website](https://spitetv.com)
 - [Spool](https://github.com/spool-player/spool) - mpv-based client for LG TVs, desktop and Android. `Jellyfin` `Emby` · `Windows` `macOS` `Linux` `Android` `iOS` `Android TV` `tvOS` `webOS` · `MPL-2.0` `Free`
 - [SquareRoot Media](https://apps.apple.com/us/app/squareroot-media-poster-wall/id6813732902) - Poster-wall browser that shows a library as a zoomable wall of artwork and album covers. `Plex` `Jellyfin` `Emby` · `iOS` `iPadOS` `tvOS` · `Freemium`
 - [Squire](https://apps.apple.com/gb/app/xtream-iptv-player-squire/id951483331) - IPTV and media client for Xtream Codes, M3U, Put.io and home servers, organised in one place. `Plex` `Jellyfin` `+IPTV` · `iOS` `iPadOS` `tvOS` · `Free`

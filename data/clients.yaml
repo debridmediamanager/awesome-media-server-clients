@@ -23584,6 +23584,21 @@
   description: Bridge that plays the music library on Lyrion (Logitech Media Server) players.
   notes: Last push 2026-10-20.
 
+- name: SpiteTV
+  url: https://apps.apple.com/us/app/spitetv-retro-channel-guide/id6838958021
+  links:
+    site: https://spitetv.com
+  servers: [plex, jellyfin, emby]
+  official: false
+  platforms: [tvos]
+  category: live-tv
+  media: [live-tv, video]
+  open_source: false
+  price: free
+  status: active
+  status_year: 2026
+  aliases: ["SpiteTV: Retro Channel Guide"]
+  description: Apple TV app that sorts a library into up to 181 cable-style channels with a scrolling program guide.
 - name: Squire
   url: https://apps.apple.com/gb/app/xtream-iptv-player-squire/id951483331
   servers: [plex, jellyfin]

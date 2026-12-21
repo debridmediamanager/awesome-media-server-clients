@@ -2,7 +2,7 @@
 
 # CLI
 
-Every app in this list that runs on CLI. That is 75 apps with 30 for Plex and 49 for Jellyfin and 7 for Emby. Apps for more than one server count once per server. The legend is in [README.md](../README.md#legend) and every other platform is in [PLATFORMS.md](../PLATFORMS.md).
+Every app in this list that runs on CLI. That is 76 apps with 31 for Plex and 50 for Jellyfin and 7 for Emby. Apps for more than one server count once per server. The legend is in [README.md](../README.md#legend) and every other platform is in [PLATFORMS.md](../PLATFORMS.md).
 
 > **Want these apps to play straight from debrid or Usenet?** [rex](https://rex.debridmediamanager.com/) and [zurg](https://zurg.debridmediamanager.com/) are made by the team that keeps this list. [See what they do.](../README.md#from-the-maintainers)
 
@@ -79,6 +79,7 @@ Every app in this list that runs on CLI. That is 75 apps with 30 for Plex and 49
 - [pley](https://github.com/spuriousdata/pley) - Curses-based terminal audio player for Plex. `Plex` · `CLI` · `Open source` `Stale 2022`
 - [rexamp](https://github.com/defaultdino/rexamp) - Terminal music player for Plex. `Plex` · `CLI` · `MIT`
 - [Rustune](https://github.com/dzulfikar08/rustune) - Terminal music player with Winamp skin support. `Jellyfin` `Emby` `+Subsonic` · `CLI` · `MIT` `Free`
+- [sonora-tui](https://github.com/ColinTenaguillo/sonora-tui) - Music player for media servers, streaming services and local files, with gapless playback and synced lyrics. `Plex` `Jellyfin` `+Subsonic` · `CLI` · `GPL-3.0` `Free`
 - [tendril](https://github.com/jgarza9788/tendril) - Terminal music player. `Jellyfin` · `CLI` · `MIT`
 - [termtunes](https://github.com/pauldavidkelly/termtunes) - Terminal client for browsing and playing Plex playlists. `Plex` · `CLI` · `MIT`
 - [Tizonia](https://github.com/tizonia/tizonia-openmax-il) - Linux command-line music player for several sources. `Plex` · `CLI` · `LGPL-3.0` · [Snap](https://snapcraft.io/tizonia) · [AUR](https://aur.archlinux.org/packages/tizonia-all-git)

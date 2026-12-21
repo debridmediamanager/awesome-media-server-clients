@@ -23460,6 +23460,21 @@
   notes: Platform not stated.
   long_tail: true
 
+- name: sonora-tui
+  url: https://github.com/ColinTenaguillo/sonora-tui
+  servers: [plex, jellyfin]
+  also: [subsonic, local, streaming-services]
+  official: false
+  platforms: [cli]
+  category: music
+  media: [music]
+  open_source: true
+  license: GPL-3.0
+  price: free
+  status: active
+  status_year: 2026
+  description: Music player for media servers, streaming services and local files, with gapless playback and synced lyrics.
+
 - name: Sonzra
   url: https://github.com/sonzra/sonzra
   servers: [plex, jellyfin]

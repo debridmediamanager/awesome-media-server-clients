@@ -6956,6 +6956,48 @@
   status_year: 2026
   description: iPhone app for swiping through the library to triage it.
 
+- name: Flick for Plex (Xbox)
+  url: https://apps.microsoft.com/detail/9N4JQD09NWCK
+  servers: [plex]
+  official: false
+  platforms: [xbox]
+  category: player
+  media: [video]
+  open_source: null
+  price: paid
+  price_note: 7-day trial
+  status: active
+  status_year: 2026
+  description: Xbox player for a personal film and TV library with code sign-in and subtitle controls.
+
+- name: Flick for Jellyfin
+  url: https://apps.microsoft.com/detail/9N73Q9BP892Q
+  servers: [jellyfin]
+  official: false
+  platforms: [xbox]
+  category: player
+  media: [video]
+  open_source: null
+  price: paid
+  price_note: 7-day trial
+  status: active
+  status_year: 2026
+  description: Xbox player with server discovery, Quick Connect and episode resume.
+
+- name: Flick for Emby
+  url: https://apps.microsoft.com/detail/9N1FVS0LVTRH
+  servers: [emby]
+  official: false
+  platforms: [xbox]
+  category: player
+  media: [video]
+  open_source: null
+  price: paid
+  price_note: 7-day trial
+  status: active
+  status_year: 2026
+  description: Xbox player with local server discovery, code sign-in and episode resume.
+
 - name: Flicktote
   url: https://apps.apple.com/de/app/flicktote/id6822864981
   servers: [jellyfin, emby]

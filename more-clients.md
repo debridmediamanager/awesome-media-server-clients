@@ -10,7 +10,7 @@ Smaller Plex and Jellyfin and Emby clients. They live only on GitHub with no rel
 
 - [Cross-platform](#cross-platform) (48)
 - [Android, Android TV and HarmonyOS](#android-android-tv-and-harmonyos) (62)
-- [Apple platforms](#apple-platforms) (57)
+- [Apple platforms](#apple-platforms) (56)
 - [Desktop](#desktop) (73)
 - [Web](#web) (76)
 - [Consoles and homebrew](#consoles-and-homebrew) (15)
@@ -46,7 +46,7 @@ Smaller Plex and Jellyfin and Emby clients. They live only on GitHub with no rel
 - [Jellydroid (chrisharrington)](https://github.com/chrisharrington/jellydroid) - React Native client for Android and iOS. `Jellyfin` · `Android` `iOS` · `Open source` `Free` `Stale 2025`
 - [jellyfin-home-theater](https://github.com/deniskostadinov1995/jellyfin-home-theater) - Smart TV-style frontend for home-theater PCs. `Jellyfin` · `Windows` `Web` · `MIT` `Free`
 - [Jellyfinity](https://github.com/BenGroll/Jellyfinity-Client) - Jellyfin client app. `Jellyfin` · `Android` `iOS` · `MIT` `Free`
-- [JellyPlayer (qiuleidee)](https://github.com/qiuleidee/JellyPlayer) - Jellyfin web client with an Infuse-inspired design. `Jellyfin` · `Web` `Android TV` · `Open source` `Free`
+- JellyPlayer (qiuleidee) - Jellyfin web client with an Infuse-inspired design. `Jellyfin` · `Web` `Android TV` · `Open source` `Free` `Ended 2026`
 - [JellyReco](https://github.com/HARDWELL9191/AniTrack) - Jellyfin player that suggests what to watch next. `Jellyfin` · `Windows` `Linux` `iOS` · `Open source` `Free`
 - [JSync](https://github.com/thecomputer07/jsync) - Player for iPhone, iPad, Android and Android TV that keeps viewers in sync. `Jellyfin` · `Android` `iOS` `iPadOS` `Android TV` · `MIT` `Free`
 - [Kotone](https://github.com/alicegay/kotone-desktop) - Desktop music client. `Jellyfin` · `Windows` `macOS` `Linux` `Android` `iOS` · `Open source` `Free` · [Source](https://github.com/alicegay/kotone)
@@ -156,7 +156,6 @@ Smaller Plex and Jellyfin and Emby clients. They live only on GitHub with no rel
 - [Emby-Player-iOS](https://github.com/MatsMoll/Emby-Player-iOS) - iOS player app, last updated in 2019. `Emby` · `iOS` · `Open source` `Free` `Stale 2019`
 - [EMPlayer (sonsongithub)](https://github.com/sonsongithub/EMPlayer) - iOS app for browsing a media server. `Emby` · `iOS` · `MIT` `Free`
 - [Finn](https://github.com/troendheim/finn) - Apple TV client. `Jellyfin` · `tvOS` · `Open source` `Free`
-- [Glide](https://github.com/sssnto/Glide) - iPhone and iPad player for server, NAS SMB/WebDAV and local videos. `Jellyfin` `Emby` · `iOS` `iPadOS` · `Open source` `Free`
 - [GravyFin](https://github.com/Remguru/GravyFin) - Barebones Apple TV client. `Jellyfin` · `tvOS` · `Open source` `Free`
 - [Jello](https://github.com/eeston/jello) - Music app with an Apple Music-style interface. `Jellyfin` · `iOS` · `MIT` `Free`
 - [jellyblair](https://github.com/hmblair/jellyblair) - Audiobook player for Mac and iPhone. `Jellyfin` · `macOS` `iOS` · `MIT`
@@ -293,7 +292,7 @@ Smaller Plex and Jellyfin and Emby clients. They live only on GitHub with no rel
 - [Faraday](https://github.com/sadgen/jellyfin-faraday) - Lightweight React web client with floating random-playback windows. `Jellyfin` · `Web` · `MIT` `Free`
 - [Folio](https://github.com/PeterEFrancis/audiobook-player) - Installable audiobook web app for Plex, Jellyfin, Emby and Audiobookshelf, with offline downloads. `Plex` `Jellyfin` `Emby` `+Audiobookshelf` · `Web` · `Open source`
 - [FretzPod](https://github.com/coltonfretz/fretzpod) - iPod Classic-style web music player. `Jellyfin` · `Web` · `MIT` `Free`
-- [Glassfin (pkyanam)](https://github.com/pkyanam/jellyflex) - Plex-inspired Jellyfin web front end. `Jellyfin` · `Web` · `Open source` `Free`
+- Glassfin (pkyanam) - Plex-inspired Jellyfin web front end. `Jellyfin` · `Web` · `Open source` `Free` `Ended 2026`
 - [GVP v3](https://github.com/bjh021149/gvpv3) - Flutter Emby client; only the experimental web build works so far, mobile and desktop builds are planned. `Emby` · `Web` · `Open source` `Free` `Beta`
 - [hifi.kitchen](https://github.com/stayradiated/hifi.kitchen) - Web music client for Plex, from 2019. `Plex` · `Web` · `MIT` `Free` `Stale 2019`
 - [Jailfin](https://github.com/faulander/Jailfin) - Personal browser and PWA client tuned for landscape tablets, with a hideable Next Up list. `Jellyfin` · `Web` · `Open source` `Free`

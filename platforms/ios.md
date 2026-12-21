@@ -2,7 +2,7 @@
 
 # iOS
 
-Every app in this list that runs on iOS. That is 584 apps with 263 for Plex and 443 for Jellyfin and 257 for Emby. Apps for more than one server count once per server. The legend is in [README.md](../README.md#legend) and every other platform is in [PLATFORMS.md](../PLATFORMS.md).
+Every app in this list that runs on iOS. That is 582 apps with 262 for Plex and 442 for Jellyfin and 255 for Emby. Apps for more than one server count once per server. The legend is in [README.md](../README.md#legend) and every other platform is in [PLATFORMS.md](../PLATFORMS.md).
 
 > **Want these apps to play straight from debrid or Usenet?** [rex](https://rex.debridmediamanager.com/) and [zurg](https://zurg.debridmediamanager.com/) are made by the team that keeps this list. [See what they do.](../README.md#from-the-maintainers)
 
@@ -30,7 +30,6 @@ Every app in this list that runs on iOS. That is 584 apps with 263 for Plex and 
 - [AllCast](https://apps.apple.com/fr/app/allcast-recopie-d%C3%A9cran-tv/id474717827) - Screen-mirroring and casting app that also streams from servers and DLNA to smart TVs. `Plex` `+IPTV` · `iOS` `iPadOS` · `Free`
 - [AllPlayer Pro](https://apps.apple.com/us/app/allplayer-pro/id6761591864) - Media player and manager with a movie wall, iCloud sync and playback from local, NAS and cloud sources. `Plex` `Jellyfin` `Emby` · `macOS` `iOS` `iPadOS` `tvOS` `visionOS` `watchOS` · `Free`
 - [Altcast](https://github.com/filipefilardi/altcast) - Movies and TV client for Jellyfin. `Jellyfin` · `macOS` `Android` `iOS` · `Apache-2.0` `Free` · [Google Play](https://play.google.com/store/apps/details?id=com.silent_summit.altcast)
-- [AltEmby](https://github.com/kyrollosnageh/AltEmby) - Flutter streaming client. `Emby` · `Android` `iOS` · `Open source` `Free`
 - [Anemone](https://github.com/DylanDuff/anemone) - Jellyfin client for iPhone, Android and Android TV; the Apple TV app is still in progress. `Jellyfin` · `Android` `iOS` `Android TV` · `Open source` `Free`
 - [AnyTV](https://apps.apple.com/us/app/anytv-iptv-player-m3u-xtream/id6450650101) - IPTV and library player for M3U, Xtream and server sources with posters, episode guides and a TV guide. `Plex` `Jellyfin` `Emby` `+IPTV` · `iOS` `iPadOS` `tvOS` · `Subscription`
 - [ApexPlayer](https://apps.apple.com/us/app/apexplayer-own-your-feed/id6802367377) - Player for Jellyfin, Plex, Emby and ApexFeeder libraries with a one-time Pro purchase for the full library. `Plex` `Jellyfin` `Emby` · `macOS` `iOS` `iPadOS` `tvOS` `visionOS` · `Freemium`
@@ -134,7 +133,6 @@ Every app in this list that runs on iOS. That is 584 apps with 263 for Plex and 
 - [Freya Player](https://apps.apple.com/us/app/freya-player/id6761883699) - Client for Plex and Jellyfin servers built around a native Apple TV interface. `Plex` `Jellyfin` · `macOS` `iOS` `iPadOS` `tvOS` · `Free`
 - [Gen Player](https://apps.apple.com/us/app/gen-player/id6760933333) - Media manager and player for SMB, WebDAV, FTP, Alist, NFS and IPTV sources plus media servers. `Plex` `Jellyfin` `Emby` `+IPTV` · `macOS` `iOS` `iPadOS` `tvOS` · `Paid` · [Source](https://github.com/fugary/gen-player-pages)
 - [Glassfin](https://github.com/doombadroid/glassfin) - Fork of Streamyfin. `Jellyfin` · `Android` `iOS` · `MPL-2.0` `Free`
-- [Glide](https://github.com/sssnto/Glide) - iPhone and iPad player for server, NAS SMB/WebDAV and local videos. `Jellyfin` `Emby` · `iOS` `iPadOS` · `Open source` `Free`
 - [Gravity](https://apps.apple.com/us/app/gravity-your-cloud-media-hub/id6813851230) - Cloud-first media library that builds posters and metadata from OpenList and cloud folders, plus media servers. `Jellyfin` `Emby` · `macOS` `iOS` `iPadOS` `tvOS` · `Free`
 - [GreenPlayer](https://apps.apple.com/us/app/greenplayer-media-player/id6803910858) - Video player for local, iCloud Drive and NAS files plus Jellyfin and Emby libraries, with one-tap enhancement. `Jellyfin` `Emby` · `macOS` `iOS` `iPadOS` · `Free`
 - [HamHub](https://apps.apple.com/app/id6458691598) - Apple-platform player for media servers and cloud drives. `Plex` `Jellyfin` `Emby` · `macOS` `iOS` `iPadOS` `tvOS` `CarPlay` · `Freemium`
@@ -389,6 +387,7 @@ Every app in this list that runs on iOS. That is 584 apps with 263 for Plex and 
 - [Zaply](https://apps.apple.com/us/app/zaply-iptv-player-live-tv/id6817406667) - IPTV player for M3U and Xtream lists that also plays media-server libraries. `Plex` `Jellyfin` `Emby` `+IPTV` · `iOS` `iPadOS` `tvOS` `CarPlay` · `Freemium`
 - [Zelefin](https://github.com/rndllb/Zelefin) - Mac, iPhone and Android client with its own push-notification plugin. `Jellyfin` `Emby` `+Silo` · `macOS` `Android` `iOS` `iPadOS` · `GPL-3.0` `Free` · [Website](https://zelefin.app) · [TestFlight](https://testflight.apple.com/join/hHBVNKTj)
 - [zFuse](https://apps.apple.com/cn/app/id1054505347) - iPhone client. `Jellyfin` `Emby` · `iOS` `iPadOS` `tvOS` · `Freemium` · [App Store](https://apps.apple.com/app/id1009747025)
+- [Zoet](https://apps.apple.com/us/app/id6814679647) - iPhone and iPad player for server, SMB, WebDAV and local videos, with side-by-side playback of two clips. `Jellyfin` `Emby` · `iOS` `iPadOS` · `Free` · [Website](https://zoet.sssnto.cn)
 - [Zoeyflix](https://apps.apple.com/us/app/zoeyflix/id6757206770) - Client for streaming and downloading shows and movies for offline viewing, with MKV and Opus support. `Jellyfin` · `iOS` `iPadOS` · `Free`
 - [Zoggyfin](https://github.com/zog-tech/zoggyfin) - Client for iPhone, iPad, the web and Mac; Android is coming soon. `Jellyfin` · `macOS` `Web` `iOS` `iPadOS` · `MPL-2.0` `Free` · [TestFlight](https://testflight.apple.com/join/qRFABNBJ)
 - [Zplayer Private Cinema](https://apps.apple.com/us/app/zplayer-private-cinema/id6814412951) - Player for Emby, Jellyfin, Feiniu (via its Jellyfin-compatible service), SMB shares and local files. `Jellyfin` `Emby` `+fnOS` · `macOS` `iOS` `iPadOS` `tvOS` · `Freemium`
@@ -548,7 +547,6 @@ Every app in this list that runs on iOS. That is 584 apps with 263 for Plex and 
 - [Wavetile](https://github.com/derrellwilliams/wavetile) - iPhone player for music and podcasts. `Jellyfin` · `iOS` `CarPlay` · `MPL-2.0` `Free` · [TestFlight](https://testflight.apple.com/join/pk9dyfMq)
 - [Wristrax](https://apps.apple.com/us/app/wristrax/id6758014508) - Apple Watch music player. `Plex` · `iOS` `watchOS`
 - [xsMusic](https://apps.apple.com/us/app/xsmusic/id6743747005) - Jellyfin music player for streaming and downloading your library. `Jellyfin` · `macOS` `iOS` `iPadOS` · `Free` · [App Store](https://apps.apple.com/us/app/xsmusic-player/id6743954138)
-- [Yinhu Music](https://apps.apple.com/us/app/yinhu-music/id6738853540) - Music player for NAS libraries with Jellyfin integration and CarPlay. `Plex` `Jellyfin` `Emby` · `macOS` `iOS` `iPadOS` `tvOS` `CarPlay` · `Paid` · [Source](https://github.com/jxweb/YinHuMusic)
 - [Yuzic](https://github.com/yuzicapp/yuzic) - Music player for Navidrome and Jellyfin libraries with offline downloads and a recently-played home. `Plex` `Jellyfin` `Emby` `+Subsonic` · `Android` `iOS` `iPadOS` `CarPlay` `Android Auto` · `GPL-3.0` `Free` · [Google Play](https://play.google.com/store/apps/details?id=com.arinora.rawarr)
 - [对音](https://apps.apple.com/us/app/%E5%AF%B9%E9%9F%B3/id6770529688) - Music player for personal servers, WebDAV, OpenList and device music, with several saved servers. `Jellyfin` `Emby` `+Subsonic` · `iOS` `iPadOS` · `Paid`
 - [掌音](https://apps.apple.com/tw/app/%E6%8E%8C%E9%9F%B3/id6779252636) - Music player for self-hosted libraries with local playback and customizable CarPlay buttons. `Jellyfin` `+Subsonic` · `iOS` `iPadOS` `CarPlay` · `Free`
@@ -594,7 +592,7 @@ Every app in this list that runs on iOS. That is 584 apps with 263 for Plex and 
 ## Companions
 
 - [Accio for Plex](https://apps.apple.com/us/app/accio-for-plex/id6759935357) - iPhone app for making Seerr requests. `Plex` · `iOS` `iPadOS` `tvOS`
-- [EmbyUserHub](https://apps.apple.com/cn/app/embyuserhub/id6759602198) - iPhone server user admin and statistics app. `Emby` · `iOS` · `Free`
+- [EmbyUserHub](https://apps.apple.com/us/app/embyuserhub/id6759602198) - iPhone server user admin and statistics app. `Emby` · `iOS` · `Free`
 - [Flick for Plex](https://apps.apple.com/us/app/flick-for-plex/id6806605373) - iPhone app for swiping through the library to triage it. `Plex` · `iOS` `iPadOS` · `Freemium`
 - [NasScale](https://apps.apple.com/us/app/nasscale/id6796591787) - Synology NAS manager with built-in Tailscale for files, transfers and downloads, plus optional Jellyfin playback. `Jellyfin` · `iOS` · `Free`
 - [Plex & Kodi Remote](https://apps.apple.com/app/id403716879) - iPhone remote control. `Plex` `+Kodi` · `iOS` `iPadOS` `watchOS` · `Stale 2019`

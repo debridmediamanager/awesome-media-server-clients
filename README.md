@@ -184,7 +184,6 @@ Video and general clients that play from two or all three servers.
 - [Lumovio](https://github.com/MOJI6416/lumovio-web) - Web and Android TV app with watch history and a built-in player. `Plex` `Jellyfin` · `Web` `Android TV` · `Apache-2.0`
 - [Maku](https://github.com/yanutros/maku) - Tauri client for PCs, phones and Android TV. `Plex` `Jellyfin` · `Windows` `macOS` `Linux` `Android` `Android TV` `Android Auto` · `GPL-3.0`
 - [marchen-player](https://github.com/marchen-dev/marchen-player) - Anime player with danmaku comments for local files, direct links and server libraries. `Jellyfin` `Emby` · `Windows` `macOS` `Linux` `Web` · `AGPL-3.0` `Free`
-- [Medio](https://github.com/blueone-6/medio) - Flutter library browsing client. `Jellyfin` `Emby` · `Windows` `Android` `Android TV` · `GPL-3.0` `Free`
 - [Moonfin](https://github.com/Moonfin-Client/Moonfin-Core) - Cross-platform client with music, Live TV and DVR, built for TVs as well as phones and desktops. `Plex` `Jellyfin` `Emby` `+Silo` · `Windows` `macOS` `Linux` `Web` `Android` `iOS` `iPadOS` `Android TV` `Fire TV` `tvOS` `Vega OS` `Roku` `webOS` `Tizen` `Xbox` `Android Auto` · `GPL-2.0` `Free` · [Source (Smart TV)](https://github.com/Moonfin-Client/Smart-TV) · [Source (Roku)](https://github.com/Moonfin-Client/Roku) · [App Store](https://apps.apple.com/app/id6761283970) · [Google Play](https://play.google.com/store/apps/details?id=org.moonfin.androidtv) · [Microsoft Store](https://apps.microsoft.com/detail/9plb327dd51d) · [Amazon](https://www.amazon.com/dp/B0H76BG3DW) · [AUR](https://aur.archlinux.org/packages/moonfin-bin) · [Roku](https://channelstore.roku.com/details/92a83c9f4112b76a7bcee3dc076254ca:3251a91bf7af7339652d5409ccfdcb39/moonfin)
 - [Nekofin](https://github.com/lonzzi/nekofin) - Expo-based mobile player for Jellyfin and Emby libraries. `Jellyfin` `Emby` · `Android` `iOS` · `MPL-2.0` `Free`
 - [NetEase Popcorn](https://bmh.163.com/) - Player for cloud drives, NAS, WebDAV, SMB, Emby and Jellyfin that matches posters into a personal library. `Jellyfin` `Emby` `+fnOS` · `Windows` `macOS` `Android` `iOS` `iPadOS` `Android TV` · `Free` · [App Store](https://apps.apple.com/us/app/%E7%BD%91%E6%98%93%E7%88%86%E7%B1%B3%E8%8A%B1-%E6%99%BA%E8%83%BD%E5%AA%92%E4%BD%93%E5%BA%93-%E5%85%A8%E8%83%BD%E4%BA%91%E7%9B%98-%E7%BD%91%E7%9B%98%E6%92%AD%E6%94%BE%E5%99%A8/id6553989480) · [App Store 2](https://apps.apple.com/app/id6480252695)
@@ -378,6 +377,7 @@ Video and general clients that play from two or all three servers.
 - [YingBox](https://apps.apple.com/us/app/yingbox/id6761600855) - Media player that loads M3U playlists, JSON site configurations and private media servers. `Jellyfin` `Emby` `+IPTV` · `iOS` `iPadOS` `tvOS` · `Free`
 - [YingKu](https://apps.apple.com/us/app/yingku-video-player/id6816915245) - Video player for SMB shares, WebDAV, Aliyun Drive, media servers and local files. `Plex` `Jellyfin` `Emby` · `iOS` `iPadOS` `tvOS` · `Freemium`
 - [zFuse](https://apps.apple.com/cn/app/id1054505347) - iPhone client. `Jellyfin` `Emby` · `iOS` `iPadOS` `tvOS` · `Freemium` · [App Store](https://apps.apple.com/app/id1009747025)
+- [Zoet](https://apps.apple.com/us/app/id6814679647) - iPhone and iPad player for server, SMB, WebDAV and local videos, with side-by-side playback of two clips. `Jellyfin` `Emby` · `iOS` `iPadOS` · `Free` · [Website](https://zoet.sssnto.cn)
 - [Zplayer Private Cinema](https://apps.apple.com/us/app/zplayer-private-cinema/id6814412951) - Player for Emby, Jellyfin, Feiniu (via its Jellyfin-compatible service), SMB shares and local files. `Jellyfin` `Emby` `+fnOS` · `macOS` `iOS` `iPadOS` `tvOS` · `Freemium`
 - [Zuno](https://apps.apple.com/us/app/id6759619793) - Apple-platform player with a 'Zuno Live' guide view. `Plex` `Jellyfin` `Emby` · `macOS` `iOS` `iPadOS` `tvOS` · `Freemium`
 - [映盒TV](https://testflight.apple.com/join/cGrUnMAP) - Personal video aggregator with custom site configs, M3U IPTV and private media servers. `Jellyfin` `Emby` `+IPTV` · `tvOS` · `Beta`
@@ -446,7 +446,6 @@ Third-party video and general clients for Jellyfin only.
 - [Jellyfish](https://github.com/Jellyfish-Client/Mobile-Desktop) - Flutter Jellyfin client with built-in Jellyseerr requests. `Jellyfin` · `Windows` `macOS` `Linux` `Android` `iOS` · `Open source` `Free`
 - [Jellyflix](https://github.com/jellyflix-app/jellyflix) - Cross-platform client for phones and desktops. `Jellyfin` · `Windows` `macOS` `Linux` `Android` `iOS` `iPadOS` · `GPL-3.0` `Free` · [Google Play](https://play.google.com/store/apps/details?id=com.ambark.jellyflix) · [App Store](https://apps.apple.com/us/app/jellyflix/id6476043683)
 - [jellyflut](https://github.com/Thomas-Sohier/jellyflut) - Flutter Jellyfin client started as a side project. `Jellyfin` · `Windows` `Linux` `Android` `iOS` · `MIT` `Free` `Stale 2025`
-- [JellyMax](https://github.com/Doulvis/JellyMax) - Jellyfin client styled after HBO Max. `Jellyfin` · `Windows` `Android` `Tizen` · `MIT` `Free`
 - [Jellyplay](https://github.com/raulshma/jellyplay) - Client for Android phones, Android TV and Fire TV. `Jellyfin` · `Windows` `macOS` `Linux` `Android` `Android TV` `Fire TV` `Android Auto` · `GPL-3.0`
 - [LumaFin](https://github.com/bagodees/LumaFin-AndroidTV) - Client for Android TV, Google TV and Fire TV. Its Tizen build ended in September 2026. `Jellyfin` · `Web` `Android` `Android TV` `Fire TV` `Tizen` · `GPL-2.0` `Free` · [Source](https://github.com/bagodees/LumaFin-Android) · [Source 2](https://github.com/bagodees/lumafin-web) · [Source 3](https://github.com/bagodees/LumaFin-Tizen)
 - [Lumen (Raulpergon310)](https://github.com/Raulpergon310/lumen) - Jellyfin client for Windows, Android TV and the browser. `Jellyfin` · `Windows` `Web` `Android TV` · `MIT` `Free`
@@ -519,7 +518,6 @@ Third-party video and general clients for Jellyfin only.
 - [Lumen TV](https://github.com/nbsimmons/lumen-tv) - Fire TV and Android TV client with an Apple TV-like look and built-in Seerr requests. `Jellyfin` · `Android TV` `Fire TV` · `Open source` `Free`
 - [MediaCenter-Jellyfin](https://github.com/Madmaxx636/MediaCenter-Jellyfin) - Android TV client styled after Windows 7 Media Center. `Jellyfin` · `Android TV` `Fire TV` · `GPL-3.0` `Free`
 - [Mellow](https://github.com/Malinskiy/mellow) - Android client. `Jellyfin` · `Android` `Android Auto` · `Apache-2.0`
-- [Mirufin](https://github.com/wjmcspirit/mirufin) - Living-room Android TV client. `Jellyfin` · `Android TV` · `Open source` `Free`
 - [MPV Infinity](https://github.com/ZHINFINITY/Mpv-infinity) - Android video player with mpv and Media3 engines that plays from a Jellyfin library. `Jellyfin` · `Android` · `Open source` `Free`
 - [MuseVu](https://musevu.com) - TV-first video client with phone and tablet builds. `Jellyfin` · `Android` `Android TV` `Fire TV` · `Freemium` · [Google Play](https://play.google.com/store/apps/details?id=com.thefuturecoderx.musevu) · [Amazon](https://www.amazon.com/dp/B0HG8GPR6Z)
 - [nahcon](https://github.com/Nandanrmenon/nahcon) - Android client built with Flutter. `Jellyfin` · `Android` · `MIT` `Stale 2025` · [Google Play](https://play.google.com/store/apps/details?id=com.nahnah.nahcon)
@@ -666,7 +664,6 @@ Third-party video and general clients for Jellyfin only.
 - [Minimal Fin](https://github.com/CodingFries/minimal_fin) - Minimal desktop Jellyfin client laid out for wide OLED monitors. `Jellyfin` · `Windows` · `GPL-3.0` `Free` `Stale 2025`
 - [Noktus](https://github.com/jessielw/Noktus) - Thin desktop client that offers both web-based and mpv playback. `Jellyfin` · `Windows` `macOS` `Linux` · `GPL-3.0` `Free`
 - [Nova Player](https://github.com/Bryson-he/nova-player) - Player for Windows. `Jellyfin` · `Windows` · `MIT` `Free`
-- [OwnJelly](https://github.com/gustavomgama/ownjelly) - Desktop Jellyfin client. `Jellyfin` · `Windows` `Linux` · `GPL-3.0` `Free`
 - [Sukiflix](https://github.com/sukrasuki/Sukiflix) - Personal desktop Jellyfin client. `Jellyfin` · `Windows` · `Open source` `Free`
 - [Tabbyfin](https://github.com/lgpy/tabbyfin) - Rust egui desktop client that plays through mpv. `Jellyfin` · `Windows` `macOS` `Linux` · `GPL-3.0` `Free`
 - [tbis](https://github.com/mahi160/tbis) - Native macOS Jellyfin client built with GPUI and embedded mpv. `Jellyfin` · `macOS` · `GPL-3.0` `Free`
@@ -772,7 +769,6 @@ Third-party video and general clients for Plex only.
 - [plex-desktop-client](https://github.com/austinkregel/plex-desktop-client) - Personal Tauri-based Plex desktop client. `Plex` · `Windows` `macOS` `Linux` · `MIT` `Free`
 - [Plexible](https://github.com/serrebidev/Plexible) - Plex client designed for screen readers, with Windows, macOS and Linux builds. `Plex` · `Windows` `macOS` `Linux` · `Open source` `Free`
 - [recalplex](https://gitlab.com/recalplex/recalplex) - Raspberry Pi NOOBS image that combines the Recalbox retro-gaming system with RasPlex. `Plex` · `Linux` · `Open source` `Stale 2020`
-- [Scanline](https://github.com/0SkillAllLuck/Scanline) - Unofficial native GTK4 and libadwaita Plex client for Linux. `Plex` · `Linux` · `GPL-3.0` `Free`
 - [tma02/plex-app](https://github.com/tma02/plex-app) - Mac wrapper app for the Plex web player, from 2015. `Plex` · `macOS` · `MIT` `Free` `Stale 2015`
 - [Tuxflix](https://github.com/codingncaffeine/Tuxflix) - Avalonia desktop client laid out like a game library, with hardware-decoded playback and resume. `Plex` · `Linux` · `GPL-3.0` `Beta` · [AUR](https://aur.archlinux.org/packages/tuxflix-bin)
 - [VidyeoFE](https://github.com/han-sz/VidyeoFE) - Native macOS front end for Plex. `Plex` · `macOS` · `Open source` `Free`
@@ -790,7 +786,6 @@ Third-party video and general clients for Emby only. Many come from the large Ch
 ### Cross-platform
 
 - [Aether](https://emby.media/community/topic/146174-new-android-tv-app-aether-a-direct-play-first-emby-client-for-windows-android-tv/) - Direct-play-first client for Windows and Android TV built with Tauri and Rust. `Emby` · `Windows` `Android TV` · `MIT` `Free` `Beta`
-- [AltEmby](https://github.com/kyrollosnageh/AltEmby) - Flutter streaming client. `Emby` · `Android` `iOS` · `Open source` `Free`
 - [EmbyFlutter](https://github.com/liyongliao/EmbyFlutter) - Flutter player for phones and desktops. `Emby` · `Windows` `macOS` `Linux` `Android` `iOS` · `Open source` `Free`
 - [emby_my_client](https://github.com/jsdfhasuh/emby_my_client) - Android and iOS client with a focused feature set. `Emby` · `Android` `iOS` `iPadOS` · `Open source` `Free`
 - [emby-shorts-player](https://github.com/zym20192019/emby-shorts-player) - Player that browses videos in a TikTok-style short-video feed. `Emby` · `Windows` `Android` · `Open source` `Free`
@@ -827,7 +822,6 @@ Third-party video and general clients for Emby only. Many come from the large Ch
 - [Harflix](https://github.com/Actrlq/Harflix) - HarmonyOS video player; a phone-first project that is still adding features. `Emby` · `HarmonyOS` · `GPL-3.0` `Free`
 - [MediaHub](https://github.com/fwzm/MediaHub) - Compose-based Android player for Emby and local files; Jellyfin, Plex and WebDAV sources are planned. `Emby` · `Android` · `Open source` `Beta`
 - [nasplayer](https://gitee.com/shruihu/nasplayer) - Flutter video player for local files and Emby streaming. `Emby` · `Android` · `Apache-2.0`
-- [nasvideoplayer](https://gitee.com/shruihu/nasvideoplayer) - Kotlin NAS video player for Android phones and TVs that browses and plays an Emby library. `Emby` · `Android` `Android TV` · `Open source`
 - [OpenEmby TV](https://github.com/shareven/openemby_tv) - Open-source client for Android TV boxes. `Emby` · `Android TV` · `Open source` `Free`
 - [OpenPlayer](https://github.com/xmfx11/OpenPlayer) - Android player styled after the 极影视 app. `Emby` · `Android` · `Open source` `Free`
 - [Serenity for Android](https://github.com/NineWorlds/serenity-android) - Android client optimised for television displays. `Emby` · `Android` `Android TV` `Fire TV` · `MIT` · [Amazon](https://www.amazon.com/NineWorlds-Serenity-for-Android/dp/B00H3UBS2O)
@@ -985,7 +979,6 @@ Music players and music-first clients.
 - [walkman-server](https://github.com/djmanri3/walkman-server-android-app) - Walkman-style music player for Android, iOS, Mac and the web. `Plex` `Jellyfin` `Emby` · `macOS` `Web` `Android` `iOS` `iPadOS` `Android Auto` · `GPL-3.0` `Free` · [Source](https://github.com/djmanri3/walkman-server-apple-app) · [Source 2](https://github.com/djmanri3/walkman-server)
 - [WatchAmp](https://apps.apple.com/us/app/watchamp-for-plex-jellyfin/id6761737569) - Apple Watch music player that streams, transcodes and downloads from your server for phone-free use. `Plex` `Jellyfin` `+Subsonic` · `iOS` `iPadOS` `watchOS` · `Freemium` · [Source](https://github.com/fkick/WatchAmp) · [TestFlight](https://testflight.apple.com/join/vrehhvsY)
 - [XYMusic](https://github.com/xianyvbang/XyMusic) - NAS music player for Android and Windows. `Plex` `Jellyfin` `Emby` `+Subsonic` · `Windows` `Android` · `Apache-2.0` `Free`
-- [Yinhu Music](https://apps.apple.com/us/app/yinhu-music/id6738853540) - Music player for NAS libraries with Jellyfin integration and CarPlay. `Plex` `Jellyfin` `Emby` · `macOS` `iOS` `iPadOS` `tvOS` `CarPlay` · `Paid` · [Source](https://github.com/jxweb/YinHuMusic)
 - [Yueyin TV](https://github.com/Traceci/yueyin-tv) - Android TV and phone music player for self-hosted libraries. `Plex` `Jellyfin` `Emby` `+Subsonic` `+fnOS` · `Android` `Android TV` · `GPL-3.0` `Free`
 - [Yuzic](https://github.com/yuzicapp/yuzic) - Music player for Navidrome and Jellyfin libraries with offline downloads and a recently-played home. `Plex` `Jellyfin` `Emby` `+Subsonic` · `Android` `iOS` `iPadOS` `CarPlay` `Android Auto` · `GPL-3.0` `Free` · [Google Play](https://play.google.com/store/apps/details?id=com.arinora.rawarr)
 - [ZMusic](https://meta.appinn.net/t/topic/94903) - Music player under 3 MB with no ads or tracking. `Plex` `Jellyfin` `Emby` `+Subsonic` · `Android` · `Free`
@@ -1157,7 +1150,6 @@ Music players and music-first clients.
 - [Shrimphony](https://apps.apple.com/us/app/shrimphony/id6809664949) - Focused Jellyfin music player with albums, artists, genres, playlists and grouped search. `Jellyfin` · `Android` `iOS` `iPadOS` `CarPlay` `Android Auto` · `Free` · [Source](https://github.com/HucksleyNash/shrimphony)
 - [Sillon Musique](https://apps.apple.com/us/app/sillon-musique/id6822914803) - Jellyfin music player with lossless playback, synced lyrics and a Cover Flow album browser. `Jellyfin` · `macOS` `iOS` `CarPlay` `watchOS` · `Free`
 - [Sonarune](https://github.com/Ariazonaa/sonarune) - Desktop music client built with Tauri and Svelte. `Jellyfin` · `Windows` · `GPL-3.0` `Free`
-- [Sonethyst](https://github.com/sqwiziiy/Sonethyst) - Customisable Android music player. `Jellyfin` `+Subsonic` · `Android` `Android Auto` · `GPL-3.0` `Free`
 - [Songsta](https://github.com/steggi-bernd/Songsta) - Music player for your own collection on Windows, Linux and Android. `Jellyfin` `+Subsonic` · `Windows` `Linux` `Android` · `GPL-3.0` `Free`
 - [Sonixd Redux](https://github.com/joffrey-b/Sonixd-Redux) - Desktop music client forked from Sonixd. `Jellyfin` `+Subsonic` · `Windows` `macOS` `Linux` · `GPL-3.0` `Free`
 - [Subatomic](https://apps.apple.com/us/app/subatomic-navidrome-client/id6761458858) - iOS client for self-hosted music servers that streams audio in chunks. `Jellyfin` `+Subsonic` · `iOS` `iPadOS` · `Paid`
@@ -1363,7 +1355,6 @@ Apps for consoles and headsets and cars and watches. Also TV systems and Kodi an
 
 - [4XVR](https://www.altlabvr.com/4xvr-video-player) - VR video player for Meta Quest, PICO and Apple Vision Pro. `Plex` `Jellyfin` `Emby` · `Quest` `Pico` `visionOS` · `Paid` · [Meta Store](https://www.meta.com/experiences/4xvr-video-player/5936567899722707/) · [App Store](https://apps.apple.com/app/id6737879659)
 - [Aurora for Plex](https://apps.apple.com/app/id6547867554) - Apple Vision Pro client. `Plex` · `visionOS`
-- [B0BEmby VR](https://github.com/wangbob-0787/B0BEmby-VR) - Virtual-cinema Emby client for the PICO 4. `Emby` · `Pico` · `Open source` `Free`
 - [CineDepth](https://www.reddit.com/r/VisionPro/comments/1vhjxm1/cinedepth_my_2dto3d_video_app_now_supports/) - Vision Pro player that converts 2D video to 3D. `Plex` `Jellyfin` `Emby` · `visionOS` · `Free`
 - [CineVoid](https://www.meta.com/en-gb/experiences/cinevoid-vr-media-player/1199393973267430/) - Meta Quest VR media player. `Plex` `Jellyfin` `Emby` · `Quest` · `Paid`
 - [Depthray](https://www.meta.com/experiences/depthray-3d-video-player/1343679048826072/) - Meta Quest player that converts 2D video to 3D. `Plex` `Jellyfin` `Emby` `+Stremio addons` · `Quest` · `Free`
@@ -1593,7 +1584,7 @@ These do not play media themselves. They control or manage a server or connect i
 
 - [Accio for Plex](https://apps.apple.com/us/app/accio-for-plex/id6759935357) - iPhone app for making Seerr requests. `Plex` · `iOS` `iPadOS` `tvOS`
 - [Emby Companion](https://github.com/ffinly/emby-companion) - Library discovery app that hands playback to an external player and syncs watch progress. `Emby` · `macOS` · `Open source` `Free`
-- [EmbyUserHub](https://apps.apple.com/cn/app/embyuserhub/id6759602198) - iPhone server user admin and statistics app. `Emby` · `iOS` · `Free`
+- [EmbyUserHub](https://apps.apple.com/us/app/embyuserhub/id6759602198) - iPhone server user admin and statistics app. `Emby` · `iOS` · `Free`
 - [Flick for Plex](https://apps.apple.com/us/app/flick-for-plex/id6806605373) - iPhone app for swiping through the library to triage it. `Plex` · `iOS` `iPadOS` · `Freemium`
 - [HifiMule](https://github.com/HifiMule/HifiMule) - Sync tool that copies music and playlists to MTP phones and watches, USB drives and Rockbox players. `Jellyfin` `+Subsonic` `+Audiobookshelf` · `Windows` `macOS` `Linux` · `GPL-2.0`
 - [Homelab](https://f-droid.org/packages/com.homelab.app/) - Android dashboard for the server and *arr apps. `Plex` · `Android` · `Open source`
@@ -1634,7 +1625,9 @@ These do not play media themselves. They control or manage a server or connect i
 Apps that were withdrawn or archived or abandoned. Kept for reference.
 
 - [ABJC-tvOS](https://github.com/ABJC/ABJC-tvOS) - Apple TV client. `Jellyfin` · `tvOS` · `Open source` `Ended 2022`
+- AltEmby - Flutter streaming client. `Emby` · `Android` `iOS` · `Open source` `Free` `Ended 2026`
 - [AmpFin](https://github.com/rasmuslos/AmpFin) - Music player. `Jellyfin` · `iOS` `iPadOS` · `Open source` `Ended 2025`
+- B0BEmby VR - Virtual-cinema Emby client for the PICO 4. `Emby` · `Pico` · `Open source` `Free` `Ended 2026`
 - [bruhdudeisdead/Jellyfin-Legacy-iOS](https://github.com/bruhdudeisdead/Jellyfin-Legacy-iOS) - Client for legacy iOS versions; the repository is archived. `Jellyfin` · `iOS` · `Open source` `Free` `Ended 2026`
 - [carstream-android-auto](https://github.com/thekirankumar/carstream-android-auto) - Android Auto video player for Plex and YouTube. `Plex` · `Android Auto` · `Apache-2.0` `Ended 2021`
 - CarTV (Lyntra) - M3U playlist player with iPhone screen mirroring to the car display, for use when parked. `Jellyfin` `Emby` `+IPTV` · `iOS` · `Free` `Ended 2026`
@@ -1665,6 +1658,7 @@ Apps that were withdrawn or archived or abandoned. Kept for reference.
 - [Jellyfin Theater](https://github.com/jellyfin-archive/jellyfin-desktop-electron) - Early Electron desktop app, replaced by Jellyfin Media Player. `Jellyfin` · `Windows` `macOS` `Linux` · `GPL-2.0` `Ended 2020`
 - [jellyfin-tui (austinwilcox)](https://github.com/austinwilcox/jellyfin-tui) - Rust terminal client; the repository became a Navidrome client in 2026, v0.5.1 is the last Jellyfin build. `Jellyfin` · `CLI` · `MIT` `Ended 2026`
 - [Jellyfuse](https://github.com/OverGlass/jellyfuse-rn-legacy) - Legacy React Native Jellyfin client with Jellyseerr requests. `Jellyfin` · `iOS` · `GPL-3.0` `Free` `Ended 2026`
+- JellyMax - Jellyfin client styled after HBO Max. `Jellyfin` · `Windows` `Android` `Tizen` · `MIT` `Free` `Ended 2026`
 - [jfin](https://github.com/Sophia-Craw/jfin) - Music client for a Jellyfin library. `Jellyfin` · `Windows` `macOS` `Linux` · `Open source` `Free` `Ended 2026`
 - [jfmp](https://github.com/n-peugnet/jfmp) - Music player. `Jellyfin` · `Windows` `macOS` `Linux` · `GPL-3.0` `Ended 2020`
 - [jidoujisho](https://github.com/arianneorpilla/jidoujisho) - Japanese-learning immersion app that can stream video from a Jellyfin library. `Jellyfin` · `Android` · `GPL-3.0` `Free` `Ended 2025`
@@ -1673,12 +1667,16 @@ Apps that were withdrawn or archived or abandoned. Kept for reference.
 - [LinPlayer](https://github.com/zzzwannasleep/LinPlayer) - Emby client with a Go core and a native interface per platform; archived. `Emby` · `Windows` `Linux` `Android` `Android TV` · `AGPL-3.0` `Ended 2026`
 - [LunaSea](https://github.com/jagandeepbrar/lunasea) - Controller for the *arr stack and Tautulli, for phones and desktops. `Plex` · `Windows` `macOS` `Linux` `Android` `iOS` · `Open source` `Ended 2025`
 - [Media Browser Classic](https://github.com/MediaBrowser/MediaBrowser.Classic) - Windows Media Center plug-in from Emby's Media Browser days. `Emby` · `Windows` · `Open source` `Ended 2019`
+- Medio - Flutter library browsing client. `Jellyfin` `Emby` · `Windows` `Android` `Android TV` · `GPL-3.0` `Free` `Ended 2026`
+- Mirufin - Living-room Android TV client. `Jellyfin` · `Android TV` · `Open source` `Free` `Ended 2026`
 - MK Plex - Kodi add-on. `Plex` · `Kodi` · `Ended 2017`
 - [MrMC](https://github.com/MrMC/mrmc) - Kodi fork for Apple TV and Android. `Plex` `Emby` `+Kodi` · `Android` `tvOS` · `Open source` `Ended 2020`
 - Musifyn - Flutter music client for Android. `Jellyfin` · `Android` · `MIT` `Free` `Ended 2026`
 - [Muufin](https://github.com/rikkichy/Muufin) - Music player with a Material Expressive design. `Jellyfin` · `Android` · `GPL-3.0` `Free` `Ended 2026`
+- nasvideoplayer - Kotlin NAS video player for Android phones and TVs that browses and plays an Emby library. `Emby` · `Android` `Android TV` · `Open source` `Ended 2026`
 - [nettv-plex-client](https://github.com/hitolaus/nettv-plex-client) - Plex client for Philips NetTV smart TVs. `Plex` · `Other TV` · `Open source` `Ended 2014`
 - NonSpecific44/platter - Plex music player for Linux and Android. `Plex` · `Linux` `Android` · `MIT` `Free` `Ended 2026`
+- OwnJelly - Desktop Jellyfin client. `Jellyfin` · `Windows` `Linux` · `GPL-3.0` `Free` `Ended 2026`
 - [PLAYz Media for PLEX](https://github.com/simonjhogan/PLAYz-Media-for-PLEX) - Plex app for older LG NetCast smart TVs. `Plex` · `Other TV` · `Apache-2.0` `Ended 2015`
 - Plex Alexa skill - Voice control for Plex players on Echo devices, disabled on 15 June 2026. `Plex` · `Alexa` · `Ended 2026`
 - [plex_assistant](https://github.com/maykar/plex_assistant) - Home Assistant voice-casting component. `Plex` · `Google Assistant` `Home Assistant` · `MIT` `Ended 2021`
@@ -1704,15 +1702,18 @@ Apps that were withdrawn or archived or abandoned. Kept for reference.
 - [RARflix](https://github.com/ljunkie/rarflix) - Community fork of the original Plex Roku channel; archived. `Plex` · `Roku` · `MIT` `Ended 2022`
 - [RasPlex](https://github.com/RasPlex/RasPlex) - Raspberry Pi media-centre distribution built around a Plex client. `Plex` · `Linux` · `Open source` `Free` `Ended 2021`
 - Remby - Terminal UI client that plays through mpv. `Emby` · `CLI` · `MIT` `Free` `Ended 2026`
+- Scanline - Unofficial native GTK4 and libadwaita Plex client for Linux. `Plex` · `Linux` · `GPL-3.0` `Free` `Ended 2026`
+- Sonethyst - Customisable Android music player. `Jellyfin` `+Subsonic` · `Android` `Android Auto` · `GPL-3.0` `Free` `Ended 2026`
 - [Sonixd](https://github.com/jeffvli/sonixd) - Music player. `Jellyfin` `+Subsonic` · `Windows` `macOS` `Linux` · `GPL-3.0` `Ended 2024`
 - [SPlayer](https://github.com/SPlayer-Dev/SPlayer) - Electron desktop music player with word-by-word lyrics. `Jellyfin` `Emby` `+Subsonic` · `Windows` `macOS` `Linux` · `AGPL-3.0` `Free` `Ended 2026`
 - Vanta - Self-hosted web client with its own player, watch parties and a TV mode. `Jellyfin` · `Web` · `Open source` `Free` `Ended 2026`
 - [Vantage](https://github.com/Jellyfin-PG/Vantage) - Flutter client for Android phones, Android TV and Windows. `Jellyfin` · `Windows` `Android` `Android TV` · `Open source` `Free` `Ended 2026`
 - [VoiceControlForPlex](https://github.com/atomjack/VoiceControlForPlex) - Android voice control for players. `Plex` · `Android` · `Open source` `Ended 2019`
+- Yinhu Music - Music player for NAS libraries with Jellyfin integration and CarPlay. `Plex` `Jellyfin` `Emby` · `macOS` `iOS` `iPadOS` `tvOS` `CarPlay` · `Paid` `Ended 2026`
 
 ## More clients
 
-[more-clients.md](more-clients.md) lists 431 smaller projects by platform. They live only on GitHub with no release and under 10 stars.
+[more-clients.md](more-clients.md) lists 430 smaller projects by platform. They live only on GitHub with no release and under 10 stars.
 
 ## Contribution Guidelines
 

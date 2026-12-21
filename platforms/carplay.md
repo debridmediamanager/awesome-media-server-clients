@@ -2,7 +2,7 @@
 
 # CarPlay
 
-Every app in this list that runs on CarPlay. That is 140 apps with 66 for Plex and 106 for Jellyfin and 60 for Emby. Apps for more than one server count once per server. The legend is in [README.md](../README.md#legend) and every other platform is in [PLATFORMS.md](../PLATFORMS.md).
+Every app in this list that runs on CarPlay. That is 139 apps with 65 for Plex and 105 for Jellyfin and 59 for Emby. Apps for more than one server count once per server. The legend is in [README.md](../README.md#legend) and every other platform is in [PLATFORMS.md](../PLATFORMS.md).
 
 > **Want these apps to play straight from debrid or Usenet?** [rex](https://rex.debridmediamanager.com/) and [zurg](https://zurg.debridmediamanager.com/) are made by the team that keeps this list. [See what they do.](../README.md#from-the-maintainers)
 
@@ -134,7 +134,6 @@ Every app in this list that runs on CarPlay. That is 140 apps with 66 for Plex a
 - [Umbrex](https://apps.apple.com/us/app/umbrex-music-player-for-plex/id6792601467) - Music player with 35 reactive visualizers and on-device key and BPM analysis, for a server and imported files. `Plex` · `iOS` `iPadOS` `CarPlay` · `Paid`
 - [Verbara](https://apps.apple.com/br/app/verbara-podcast-player/id6782371836) - Podcast player that merges server, Audiobookshelf and RSS feeds, with ad-free archiving. `Plex` `+Audiobookshelf` · `iOS` `CarPlay` · `Freemium`
 - [Wavetile](https://github.com/derrellwilliams/wavetile) - iPhone player for music and podcasts. `Jellyfin` · `iOS` `CarPlay` · `MPL-2.0` `Free` · [TestFlight](https://testflight.apple.com/join/pk9dyfMq)
-- [Yinhu Music](https://apps.apple.com/us/app/yinhu-music/id6738853540) - Music player for NAS libraries with Jellyfin integration and CarPlay. `Plex` `Jellyfin` `Emby` · `macOS` `iOS` `iPadOS` `tvOS` `CarPlay` · `Paid` · [Source](https://github.com/jxweb/YinHuMusic)
 - [Yuzic](https://github.com/yuzicapp/yuzic) - Music player for Navidrome and Jellyfin libraries with offline downloads and a recently-played home. `Plex` `Jellyfin` `Emby` `+Subsonic` · `Android` `iOS` `iPadOS` `CarPlay` `Android Auto` · `GPL-3.0` `Free` · [Google Play](https://play.google.com/store/apps/details?id=com.arinora.rawarr)
 - [掌音](https://apps.apple.com/tw/app/%E6%8E%8C%E9%9F%B3/id6779252636) - Music player for self-hosted libraries with local playback and customizable CarPlay buttons. `Jellyfin` `+Subsonic` · `iOS` `iPadOS` `CarPlay` · `Free`
 - [散帅播放器](https://apps.apple.com/cn/app/%E6%95%A3%E5%B8%85%E6%92%AD%E6%94%BE%E5%99%A8-nas%E9%9F%B3%E4%B9%90%E6%92%AD%E6%94%BE%E5%99%A8/id6784067140) - NAS music player with quality presets, SMB import and CarPlay browsing. `Jellyfin` `+Subsonic` · `iOS` `iPadOS` `CarPlay` · `Free`

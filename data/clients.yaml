@@ -549,7 +549,6 @@
   description: Movies and TV client for Jellyfin.
 
 - name: AltEmby
-  url: https://github.com/kyrollosnageh/AltEmby
   servers: [emby]
   official: false
   platforms: [android, ios]
@@ -557,7 +556,7 @@
   media: [video]
   open_source: true
   price: free
-  status: active
+  status: discontinued
   status_year: 2026
   description: Flutter streaming client.
 
@@ -1808,7 +1807,6 @@
   notes: by Michael Anglen
 
 - name: B0BEmby VR
-  url: https://github.com/wangbob-0787/B0BEmby-VR
   servers: [emby]
   official: false
   platforms: [pico]
@@ -1817,7 +1815,7 @@
   open_source: true
   license: other
   price: free
-  status: active
+  status: discontinued
   status_year: 2026
   description: Virtual-cinema Emby client for the PICO 4.
 
@@ -5808,7 +5806,7 @@
   notes: By Brian Douglass; v1.0.7 in the OpenStore.
 
 - name: EmbyUserHub
-  url: https://apps.apple.com/cn/app/embyuserhub/id6759602198
+  url: https://apps.apple.com/us/app/embyuserhub/id6759602198
   servers: [emby]
   official: false
   platforms: [ios]
@@ -7638,7 +7636,6 @@
   distinct: true
 
 - name: Glassfin (pkyanam)
-  url: https://github.com/pkyanam/jellyflex
   servers: [jellyfin]
   official: false
   platforms: [web]
@@ -7646,7 +7643,7 @@
   media: [video]
   open_source: true
   price: free
-  status: active
+  status: discontinued
   status_year: 2026
   aliases: [jellyflex]
   description: Plex-inspired Jellyfin web front end.
@@ -7654,20 +7651,23 @@
   long_tail: true
   distinct: true
 
-- name: Glide
-  url: https://github.com/sssnto/Glide
+- name: Zoet
+  url: https://apps.apple.com/us/app/id6814679647
+  links:
+    site: https://zoet.sssnto.cn
   servers: [jellyfin, emby]
-  also: [webdav, smb]
+  also: [webdav, smb, local]
   official: false
   platforms: [ios, ipados]
   category: player
   media: [video]
-  open_source: true
+  open_source: null
   price: free
   status: active
   status_year: 2026
-  description: iPhone and iPad player for server, NAS SMB/WebDAV and local videos.
-  long_tail: true
+  aliases: [Glide, Zoet 逐影]
+  description: iPhone and iPad player for server, SMB, WebDAV and local videos, with side-by-side playback of two clips.
+  notes: Formerly Glide; the sssnto/Glide repository is gone.
 
 - name: Glimpse Media Viewer
   url: https://github.com/jeremehancock/Glimpse
@@ -11643,7 +11643,6 @@
   long_tail: true
 
 - name: JellyMax
-  url: https://github.com/Doulvis/JellyMax
   servers: [jellyfin]
   official: false
   platforms: [windows, android, tizen]
@@ -11652,7 +11651,7 @@
   open_source: true
   license: MIT
   price: free
-  status: active
+  status: discontinued
   status_year: 2026
   description: Jellyfin client styled after HBO Max.
 
@@ -11849,7 +11848,6 @@
   distinct: true
 
 - name: JellyPlayer (qiuleidee)
-  url: https://github.com/qiuleidee/JellyPlayer
   servers: [jellyfin]
   official: false
   platforms: [web, android-tv]
@@ -11857,7 +11855,7 @@
   media: [video]
   open_source: true
   price: free
-  status: active
+  status: discontinued
   status_year: 2026
   description: Jellyfin web client with an Infuse-inspired design.
   long_tail: true
@@ -15205,7 +15203,6 @@
   notes: Source describes it only as a display; playback unconfirmed.
 
 - name: Medio
-  url: https://github.com/blueone-6/medio
   servers: [jellyfin, emby]
   official: false
   platforms: [windows, android, android-tv]
@@ -15214,7 +15211,7 @@
   open_source: true
   license: GPL-3.0
   price: free
-  status: active
+  status: discontinued
   status_year: 2026
   description: Flutter library browsing client.
 
@@ -15522,7 +15519,6 @@
   description: Native Windows and Mac client with mpv playback; phones use its built-in web app or a sideloaded iOS build.
 
 - name: Mirufin
-  url: https://github.com/wjmcspirit/mirufin
   servers: [jellyfin]
   official: false
   platforms: [android-tv]
@@ -15530,7 +15526,7 @@
   media: [video]
   open_source: true
   price: free
-  status: active
+  status: discontinued
   status_year: 2026
   description: Living-room Android TV client.
 
@@ -16747,14 +16743,13 @@
   notes: by 贺 黄. NAS management app; Jellyfin is an optional source.
 
 - name: nasvideoplayer
-  url: https://gitee.com/shruihu/nasvideoplayer
   servers: [emby]
   official: false
   platforms: [android, android-tv]
   category: player
   media: [video]
   open_source: true
-  status: active
+  status: discontinued
   status_year: 2026
   description: Kotlin NAS video player for Android phones and TVs that browses and plays an Emby library.
   notes: Same author as nasplayer.
@@ -18194,7 +18189,6 @@
   long_tail: true
 
 - name: OwnJelly
-  url: https://github.com/gustavomgama/ownjelly
   servers: [jellyfin]
   official: false
   platforms: [windows, linux]
@@ -18203,7 +18197,7 @@
   open_source: true
   license: GPL-3.0
   price: free
-  status: active
+  status: discontinued
   status_year: 2026
   description: Desktop Jellyfin client.
 
@@ -22542,7 +22536,6 @@
   notes: by Stephen Chartrand.
 
 - name: Scanline
-  url: https://github.com/0SkillAllLuck/Scanline
   servers: [plex]
   official: false
   platforms: [linux]
@@ -22551,7 +22544,7 @@
   open_source: true
   license: GPL-3.0
   price: free
-  status: active
+  status: discontinued
   status_year: 2026
   description: Unofficial native GTK4 and libadwaita Plex client for Linux.
 
@@ -23388,7 +23381,6 @@
   notes: Closed-source release repo.
 
 - name: Sonethyst
-  url: https://github.com/sqwiziiy/Sonethyst
   servers: [jellyfin]
   also: [subsonic]
   official: false
@@ -23398,7 +23390,7 @@
   open_source: true
   license: GPL-3.0
   price: free
-  status: active
+  status: discontinued
   status_year: 2026
   description: Customisable Android music player.
 
@@ -27714,9 +27706,6 @@
   notes: Not the HarmonyOS app 映屿 CineIsle.
 
 - name: Yinhu Music
-  url: https://apps.apple.com/us/app/yinhu-music/id6738853540
-  links:
-    repo: https://github.com/jxweb/YinHuMusic
   servers: [plex, jellyfin, emby]
   official: false
   platforms: [ios, ipados, macos, tvos, carplay]
@@ -27725,7 +27714,7 @@
   open_source: false
   price: paid
   price_note: $3.99
-  status: active
+  status: discontinued
   status_year: 2026
   aliases: [音乎]
   description: Music player for NAS libraries with Jellyfin integration and CarPlay.

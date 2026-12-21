@@ -14216,15 +14216,19 @@
   links:
     appstore: https://apps.apple.com/app/id6830332402?platform=tv
   servers: [plex, jellyfin, emby]
+  also: [kodi, smb, nfs, ftp, webdav]
   official: false
   platforms: [ios, ipados, macos, tvos]
   category: player
   media: [video, music]
-  open_source: null
+  open_source: false
   price: freemium
+  price_note: Free; Lumière Plus subscription or lifetime
   status: active
   status_year: 2026
+  aliases: [Lumiere - Media & Music Player]
   description: Player for personal movies, TV shows, and music, with support for shared network folders.
+  notes: by Artem Svitelskyi
 
 - name: Luma (carelessty)
   url: https://github.com/carelessty/luma
@@ -23703,8 +23707,10 @@
   price: free
   status: active
   status_year: 2026
-  aliases: ["SpiteTV: Retro Channel Guide"]
+  aliases: ["SpiteTV: Retro Cable TV Guide", "SpiteTV: Retro Channel Guide"]
   description: Apple TV app that sorts a library into up to 181 cable-style channels with a scrolling program guide.
+  notes: by Ethercycle LLC
+
 - name: Squire
   url: https://apps.apple.com/gb/app/xtream-iptv-player-squire/id951483331
   servers: [plex, jellyfin]

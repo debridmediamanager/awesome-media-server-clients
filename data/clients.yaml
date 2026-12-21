@@ -6958,7 +6958,7 @@
   url: https://apps.microsoft.com/detail/9N4JQD09NWCK
   servers: [plex]
   official: false
-  platforms: [xbox]
+  platforms: [windows, xbox]
   category: player
   media: [video]
   open_source: null
@@ -6972,7 +6972,7 @@
   url: https://apps.microsoft.com/detail/9N73Q9BP892Q
   servers: [jellyfin]
   official: false
-  platforms: [xbox]
+  platforms: [windows, xbox]
   category: player
   media: [video]
   open_source: null
@@ -6986,7 +6986,7 @@
   url: https://apps.microsoft.com/detail/9N1FVS0LVTRH
   servers: [emby]
   official: false
-  platforms: [xbox]
+  platforms: [windows, xbox]
   category: player
   media: [video]
   open_source: null
@@ -7765,7 +7765,7 @@
   links:
     site: https://nkvry.com/gray
   servers: [plex, jellyfin]
-  also: [subsonic]
+  also: [subsonic, streaming-services]
   official: false
   platforms: [ios, ipados, carplay]
   category: music
@@ -27706,6 +27706,8 @@
   notes: Not the HarmonyOS app 映屿 CineIsle.
 
 - name: Yinhu Music
+  links:
+    other: https://github.com/jxweb/YinHuMusic
   servers: [plex, jellyfin, emby]
   official: false
   platforms: [ios, ipados, macos, tvos, carplay]
@@ -27716,7 +27718,7 @@
   price_note: $3.99
   status: discontinued
   status_year: 2026
-  aliases: [音乎]
+  aliases: [音乎, 音狐音乐]
   description: Music player for NAS libraries with Jellyfin integration and CarPlay.
   notes: by ping wang.
 

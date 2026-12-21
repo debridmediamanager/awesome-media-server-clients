@@ -634,6 +634,7 @@ Third-party video and general clients for Jellyfin only.
 - [Exo Cinema](https://github.com/UhhErix/Exo-Cinema) - Windows 11 client with a native mpv player. `Jellyfin` · `Windows` · `MIT` `Free`
 - [Finplay](https://github.com/kings431/finplay) - Desktop Jellyfin client that plays through mpv. `Jellyfin` · `Windows` `macOS` `Linux` · `Open source` `Free`
 - [Fjord](https://github.com/KalasKonrad/Fjord) - Rust and Slint front end for Jellyfin. `Jellyfin` · `Linux` · `GPL-3.0` `Free`
+- [Flick for Jellyfin](https://apps.microsoft.com/detail/9N73Q9BP892Q) - Xbox player with server discovery, Quick Connect and episode resume. `Jellyfin` · `Windows` `Xbox` · `Paid`
 - [FluentFin](https://github.com/insomniachi/FluentFin) - Native Windows desktop client. `Jellyfin` · `Windows` · `GPL-3.0`
 - [Gelata](https://gitlab.com/bscubed/gelata) - GTK4/libadwaita desktop client written in Rust. `Jellyfin` · `Linux` · `GPL-3.0` `Stale 2025` · [AUR](https://aur.archlinux.org/packages/gelata-git)
 - [Jellium Desktop](https://github.com/andrewrabert/jellium-desktop) - Desktop client built on CEF and mpv by the author of the Jellyfin Desktop rewrite. `Jellyfin` · `Windows` `macOS` `Linux` · `GPL-2.0` `Beta` · [AUR](https://aur.archlinux.org/packages/jellium-desktop-git)
@@ -757,6 +758,7 @@ Third-party video and general clients for Plex only.
 ### Desktop
 
 - [champ](https://github.com/dz0ny/champ) - Raspberry Pi Plex player from 2016. `Plex` · `Linux` · `MIT` `Free` `Stale 2016`
+- [Flick for Plex (Xbox)](https://apps.microsoft.com/detail/9N4JQD09NWCK) - Xbox player for a personal film and TV library with code sign-in and subtitle controls. `Plex` · `Windows` `Xbox` · `Paid`
 - [Girens for Plex](https://gitlab.gnome.org/tijder/girens) - GTK desktop client for Linux. `Plex` · `Linux` · `Open source` · [Flathub](https://flathub.org/apps/nl.g4d.Girens)
 - [LunaVideo](https://apps.microsoft.com/detail/9n2csfcpn3j8) - WinUI 3 video player for Windows 11 that also plays local files. `Plex` · `Windows`
 - [NevuDesktop](https://github.com/Ipmake/NevuDesktop) - Desktop wrapper around the Nevu Plex web interface. `Plex` · `Windows` `macOS` `Linux` · `Open source` `Free` `Stale 2025`
@@ -872,6 +874,7 @@ Third-party video and general clients for Emby only. Many come from the large Ch
 - [EmbyFlix](https://github.com/J0n4e/Embyfix) - Netflix-style native macOS client written in SwiftUI. `Emby` · `macOS` · `GPL-3.0`
 - [EmbyMini](https://github.com/stqfdyr/embymini) - Rust desktop client modelled on SenPlayer, playing through mpv. `Emby` · `Windows` · `Open source` `Free`
 - [EmbyPlayer](https://github.com/desire668/embyplayer) - Windows desktop client on WinUI 3 with mpv playback and search across several servers. `Emby` · `Windows` · `Open source` `Free`
+- [Flick for Emby](https://apps.microsoft.com/detail/9N1FVS0LVTRH) - Xbox player with local server discovery, code sign-in and episode resume. `Emby` · `Windows` `Xbox` · `Paid`
 - [Jinx](https://github.com/SeriousQY/JINX-EmbyClient) - Simple Windows client using mpv with Anime4K upscaling; release builds only. `Emby` · `Windows`
 - [Kude](https://apps.apple.com/us/app/kude/id6757255785) - Mac video player and library manager for WebDAV, Emby and SMB with a cinema-style view. `Emby` · `macOS` · `Paid`
 - [Mambo](https://github.com/Aaleo73/Mambo) - WinUI 3 Emby client using libmpv. `Emby` · `Windows` · `GPL-3.0`
@@ -1313,9 +1316,6 @@ Apps for consoles and headsets and cars and watches. Also TV systems and Kodi an
 - [decky-plex-audiobooks](https://github.com/indyjamesb/decky-plex-audiobooks) - Steam Deck Decky plugin for listening to audiobooks. `Plex` · `Steam Deck` · `MIT`
 - [DualPlex](https://github.com/thoughts3rased/DualPlex) - Nintendo 3DS homebrew music player. `Plex` · `3DS` · `Open source`
 - [Emby5](https://github.com/bornaradusin/Emby5) - Native app for jailbroken PS5 with hardware H.264/HEVC decoding and HDR. `Jellyfin` `Emby` · `PS5` · `GPL-3.0` `Free`
-- [Flick for Emby](https://apps.microsoft.com/detail/9N1FVS0LVTRH) - Xbox player with local server discovery, code sign-in and episode resume. `Emby` · `Xbox` · `Paid`
-- [Flick for Jellyfin](https://apps.microsoft.com/detail/9N73Q9BP892Q) - Xbox player with server discovery, Quick Connect and episode resume. `Jellyfin` · `Xbox` · `Paid`
-- [Flick for Plex (Xbox)](https://apps.microsoft.com/detail/9N4JQD09NWCK) - Xbox player for a personal film and TV library with code sign-in and subtitle controls. `Plex` · `Xbox` · `Paid`
 - [Gelatinarm](https://github.com/gitman-101111/gelatinarm) - Native Xbox media client. `Jellyfin` · `Xbox` · `MIT` `Free`
 - [Jelly3DS](https://github.com/DarthTigerson/Jelly3DS) - Work-in-progress app for the 3DS and New 3DS. `Jellyfin` · `3DS` · `Open source` `Free` `Beta`
 - [Jelly5](https://github.com/02dnot/Jelly5) - Native app for jailbroken PS5 with hardware-decoded 4K HDR. `Jellyfin` `Emby` · `PS5` · `GPL-3.0` `Free`
@@ -1709,7 +1709,7 @@ Apps that were withdrawn or archived or abandoned. Kept for reference.
 - Vanta - Self-hosted web client with its own player, watch parties and a TV mode. `Jellyfin` · `Web` · `Open source` `Free` `Ended 2026`
 - [Vantage](https://github.com/Jellyfin-PG/Vantage) - Flutter client for Android phones, Android TV and Windows. `Jellyfin` · `Windows` `Android` `Android TV` · `Open source` `Free` `Ended 2026`
 - [VoiceControlForPlex](https://github.com/atomjack/VoiceControlForPlex) - Android voice control for players. `Plex` · `Android` · `Open source` `Ended 2019`
-- Yinhu Music - Music player for NAS libraries with Jellyfin integration and CarPlay. `Plex` `Jellyfin` `Emby` · `macOS` `iOS` `iPadOS` `tvOS` `CarPlay` · `Paid` `Ended 2026`
+- Yinhu Music - Music player for NAS libraries with Jellyfin integration and CarPlay. `Plex` `Jellyfin` `Emby` · `macOS` `iOS` `iPadOS` `tvOS` `CarPlay` · `Paid` `Ended 2026` · [Info](https://github.com/jxweb/YinHuMusic)
 
 ## More clients
 

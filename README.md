@@ -1489,7 +1489,7 @@ Apps for consoles and headsets and cars and watches. Also TV systems and Kodi an
 - [Puddler-RS](https://github.com/Vernoxvernax/Puddler-RS) - Terminal client that plays media in mpv. `Plex` `Jellyfin` `Emby` · `CLI` · `MIT` · [Source (Python)](https://github.com/Vernoxvernax/Puddler)
 - [rexamp](https://github.com/defaultdino/rexamp) - Terminal music player for Plex. `Plex` · `CLI` · `MIT`
 - [Rustune](https://github.com/dzulfikar08/rustune) - Terminal music player with Winamp skin support. `Jellyfin` `Emby` `+Subsonic` · `CLI` · `MIT` `Free`
-- [sonora-tui](https://github.com/ColinTenaguillo/sonora-tui) - Music player for media servers, streaming services and local files, with gapless playback and synced lyrics. `Plex` `Jellyfin` `+Subsonic` · `CLI` · `GPL-3.0` `Free`
+- [sonora-tui](https://github.com/ColinTenaguillo/sonora-tui) - Music player for media servers and local files with synced lyrics. Its TIDAL support uses an unofficial client ID and Apple Music/SoundCloud download a Widevine CDM. `Plex` `Jellyfin` `+Subsonic` · `CLI` · `GPL-3.0` `Free`
 - [SuperCoolPencil/cue](https://github.com/SuperCoolPencil/cue) - Terminal client forked from kino for browsing and playing media. `Plex` `Jellyfin` · `CLI` · `MIT` `Free`
 - [Tizonia](https://github.com/tizonia/tizonia-openmax-il) - Linux command-line music player for several sources. `Plex` · `CLI` · `LGPL-3.0` · [Snap](https://snapcraft.io/tizonia) · [AUR](https://aur.archlinux.org/packages/tizonia-all-git)
 - [tsirysndr/fin](https://github.com/tsirysndr/fin) - Terminal music client that can cast to Chromecast and UPnP renderers. `Jellyfin` `+Subsonic` · `CLI` · `MPL-2.0` `Free` · [Info](https://www.npmjs.com/package/@tsiry/fin)

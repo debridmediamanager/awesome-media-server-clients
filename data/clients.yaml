@@ -23469,7 +23469,7 @@
   price: free
   status: active
   status_year: 2026
-  description: Music player for media servers, streaming services and local files, with gapless playback and synced lyrics.
+  description: Music player for media servers and local files with synced lyrics. Its TIDAL support uses an unofficial client ID and Apple Music/SoundCloud download a Widevine CDM.
 
 - name: Sonzra
   url: https://github.com/sonzra/sonzra

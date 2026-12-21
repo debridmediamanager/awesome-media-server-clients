@@ -1,7 +1,7 @@
 # Awesome Media Server Clients [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 Every app that plays from a [Plex](https://www.plex.tv/) [Jellyfin](https://jellyfin.org/) or [Emby](https://emby.media/)
-server. Phones TVs desktops browsers consoles and more. The list includes official apps and 1,807 third-party
+server. Phones TVs desktops browsers consoles and more. The list includes official apps and 1,808 third-party
 ones from polished store apps to small open-source projects.
 
 > **Want these apps to play straight from debrid or Usenet?** [rex](https://rex.debridmediamanager.com/) and [zurg](https://zurg.debridmediamanager.com/) are made by the team that keeps this list. [See what they do.](#from-the-maintainers)
@@ -1295,6 +1295,7 @@ IPTV players that also read media servers. Apps that turn a library into schedul
 - [RetroGuide.TV](https://apps.apple.com/us/app/retroguide-tv/id6816213425) - Turns a media library into always-on TV channels with a schedule and program guide. `Plex` `Jellyfin` · `iOS` `iPadOS` `tvOS` · `Freemium`
 - [Smart IPTV APP](https://apps.apple.com/us/app/smart-iptv-app/id6790420279) - IPTV player for your own M3U playlists and Xtream accounts, with media server and network sources. `Plex` `+IPTV` · `iOS` · `Free`
 - [Sparkle TV](https://play.google.com/store/apps/details?id=se.hedekonsult.sparkle) - Live TV player with EPG that pulls channels from server live TV, HDHomeRun, Tvheadend, Enigma2 and Xtream. `Plex` `Jellyfin` `+IPTV` · `Android TV` `Fire TV` · `Freemium`
+- [SpiteTV](https://apps.apple.com/us/app/spitetv-retro-channel-guide/id6838958021) - Apple TV app that sorts a library into up to 181 cable-style channels with a scrolling program guide. `Plex` `Jellyfin` `Emby` · `tvOS` · `Free` · [Website](https://spitetv.com)
 - [Squire](https://apps.apple.com/gb/app/xtream-iptv-player-squire/id951483331) - IPTV and media client for Xtream Codes, M3U, Put.io and home servers, organised in one place. `Plex` `Jellyfin` `+IPTV` · `iOS` `iPadOS` `tvOS` · `Free`
 - [Stream Setu](https://apps.apple.com/br/app/stream-setu/id6821526110) - IPTV and media server player for M3U and Xtream lists, tuners and servers, covering live TV, movies and shows. `Plex` `Jellyfin` `Emby` `+IPTV` · `iOS` `iPadOS` · `Free`
 - [StreamX](https://apps.apple.com/gb/app/streamx-iptv-player-m3u/id6755919340) - IPTV player for M3U and Xtream playlists that also browses movie and series libraries. `Plex` `Jellyfin` `Emby` `+IPTV` · `iOS` `iPadOS` `tvOS` · `Free`

@@ -18015,6 +18015,22 @@
   notes: Not the same as web-gears/openplayer (Garmin).
   distinct: true
 
+- name: OpenPlayX
+  url: https://github.com/openplayx/openplayx
+  links:
+    site: https://openplayx.com/
+  servers: [plex, jellyfin, emby]
+  also: [smb, webdav, local]
+  official: false
+  platforms: [windows, macos, linux, android, android-tv, ios, tvos, tizen]
+  category: player
+  media: [video]
+  open_source: null
+  status: active
+  status_year: 2026
+  description: Multi-server media player for personal libraries with optional cross-device playback progress sync.
+  notes: Original code MIT; production build requires a private dependency. iOS and tvOS require sideloading or TestFlight; Tizen is a developer preview.
+
 - name: OpenWatchParty
   url: https://github.com/mhbxyz/OpenWatchParty
   servers: [jellyfin]

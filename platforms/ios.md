@@ -2,7 +2,7 @@
 
 # iOS
 
-Every app in this list that runs on iOS. That is 582 apps with 262 for Plex and 442 for Jellyfin and 255 for Emby. Apps for more than one server count once per server. The legend is in [README.md](../README.md#legend) and every other platform is in [PLATFORMS.md](../PLATFORMS.md).
+Every app in this list that runs on iOS. That is 583 apps with 263 for Plex and 443 for Jellyfin and 256 for Emby. Apps for more than one server count once per server. The legend is in [README.md](../README.md#legend) and every other platform is in [PLATFORMS.md](../PLATFORMS.md).
 
 > **Want these apps to play straight from debrid or Usenet?** [rex](https://rex.debridmediamanager.com/) and [zurg](https://zurg.debridmediamanager.com/) are made by the team that keeps this list. [See what they do.](../README.md#from-the-maintainers)
 
@@ -249,6 +249,7 @@ Every app in this list that runs on iOS. That is 582 apps with 262 for Plex and 
 - [ONEX](https://apps.apple.com/tw/app/onex-video-library-player/id6781184071) - Library video player that joins servers, WebDAV, NAS and device files in one browsable view. `Plex` `Jellyfin` `Emby` · `iOS` `iPadOS` · `Free`
 - [OopsPlayer](https://apps.apple.com/us/app/oopsplayer-media-player/id6758075545) - iPhone and Apple TV player for servers, SMB/WebDAV shares, cloud drives and IPTV. `Plex` `Jellyfin` `Emby` `+IPTV` · `macOS` `iOS` `iPadOS` `tvOS` `CarPlay` · `Freemium`
 - [openiptv](https://github.com/jorda0mega/openiptv) - Client that combines an Emby library with Xtream live TV, built on a Rust core. `Emby` `+IPTV` · `Web` `iOS` `iPadOS` `tvOS` · `MIT`
+- [OpenPlayX](https://github.com/openplayx/openplayx) - Multi-server media player for personal libraries with optional cross-device playback progress sync. `Plex` `Jellyfin` `Emby` · `Windows` `macOS` `Linux` `Android` `iOS` `Android TV` `tvOS` `Tizen` · [Website](https://openplayx.com/)
 - [Optic Player](https://optic-player.github.io/?lang=en) - Cross-platform video player distributed through the Microsoft Store and GitHub releases. `Emby` · `Windows` `macOS` `Linux` `Android` `iOS` · `Free` · [Source](https://github.com/optic-player/optic-player.github.io) · [Microsoft Store](https://apps.microsoft.com/detail/9pmt50svspl0)
 - [Orbit](https://brandonewade-debug.github.io/asterline-labs/apps/orbit/) - Video client with Quad View, Live TV and Invidious (YouTube) playback. `Plex` · `iOS` `iPadOS` `tvOS` · `Beta`
 - [OtusTV](https://apps.apple.com/br/app/otustv-liptv-bien-au-chaud/id6816083887) - IPTV and media player that adds M3U lists, subscriptions, media servers and your ISP box channel list. `Plex` `Jellyfin` `Emby` `+IPTV` · `iOS` `iPadOS` `tvOS` · `Freemium`

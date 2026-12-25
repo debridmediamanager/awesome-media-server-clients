@@ -2,7 +2,7 @@
 
 # tvOS
 
-Every app in this list that runs on tvOS. That is 257 apps with 139 for Plex and 197 for Jellyfin and 124 for Emby. Apps for more than one server count once per server. The legend is in [README.md](../README.md#legend) and every other platform is in [PLATFORMS.md](../PLATFORMS.md).
+Every app in this list that runs on tvOS. That is 258 apps with 140 for Plex and 198 for Jellyfin and 125 for Emby. Apps for more than one server count once per server. The legend is in [README.md](../README.md#legend) and every other platform is in [PLATFORMS.md](../PLATFORMS.md).
 
 > **Want these apps to play straight from debrid or Usenet?** [rex](https://rex.debridmediamanager.com/) and [zurg](https://zurg.debridmediamanager.com/) are made by the team that keeps this list. [See what they do.](../README.md#from-the-maintainers)
 
@@ -150,6 +150,7 @@ Every app in this list that runs on tvOS. That is 257 apps with 139 for Plex and
 - [OneTV Connect](https://apps.apple.com/us/app/onetv-connect-iptv-player/id6756811791) - IPTV player for M3U playlists, Xtream Codes and media server sources, with a carousel home screen. `Plex` `Jellyfin` `Emby` `+IPTV` · `macOS` `iOS` `iPadOS` `tvOS` `visionOS` `watchOS` · `Freemium`
 - [OopsPlayer](https://apps.apple.com/us/app/oopsplayer-media-player/id6758075545) - iPhone and Apple TV player for servers, SMB/WebDAV shares, cloud drives and IPTV. `Plex` `Jellyfin` `Emby` `+IPTV` · `macOS` `iOS` `iPadOS` `tvOS` `CarPlay` · `Freemium`
 - [openiptv](https://github.com/jorda0mega/openiptv) - Client that combines an Emby library with Xtream live TV, built on a Rust core. `Emby` `+IPTV` · `Web` `iOS` `iPadOS` `tvOS` · `MIT`
+- [OpenPlayX](https://github.com/openplayx/openplayx) - Multi-server media player for personal libraries with optional cross-device playback progress sync. `Plex` `Jellyfin` `Emby` · `Windows` `macOS` `Linux` `Android` `iOS` `Android TV` `tvOS` `Tizen` · [Website](https://openplayx.com/)
 - [Orbit](https://brandonewade-debug.github.io/asterline-labs/apps/orbit/) - Video client with Quad View, Live TV and Invidious (YouTube) playback. `Plex` · `iOS` `iPadOS` `tvOS` · `Beta`
 - [OtusTV](https://apps.apple.com/br/app/otustv-liptv-bien-au-chaud/id6816083887) - IPTV and media player that adds M3U lists, subscriptions, media servers and your ISP box channel list. `Plex` `Jellyfin` `Emby` `+IPTV` · `iOS` `iPadOS` `tvOS` · `Freemium`
 - [Parallax](https://apps.apple.com/br/app/parallax-media-player/id6796474963) - Jellyfin player for multiple servers and SMB shares, written in Swift and SwiftUI. `Jellyfin` · `iOS` `iPadOS` `tvOS` · `Paid` · [Source](https://github.com/eutialia/Parallax)

@@ -23884,6 +23884,20 @@
   notes: Hobby project; stale since 2024.
   long_tail: true
 
+- name: StreamBridge for Plex
+  url: https://streambridgeforplex.com/
+  servers: [plex]
+  also: [stremio]
+  official: false
+  platforms: [macos]
+  category: bridge
+  media: [video]
+  open_source: false
+  price: freemium
+  status: active
+  status_year: 2026
+  description: Native macOS app that adds movies and shows from Stremio catalogs and watchlists to your Plex library through a virtual drive.
+
 - name: Streamfin
   url: https://github.com/dammitjeff/streamfin-switch
   servers: [jellyfin]

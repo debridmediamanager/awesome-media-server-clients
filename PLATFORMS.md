@@ -8,7 +8,7 @@ Every listed app grouped by the platform it runs on. Letters after a name show i
 
 ## Contents
 
-- Desktop: [Windows](#windows-301) · [macOS](#macos-362) · [Linux](#linux-251)
+- Desktop: [Windows](#windows-301) · [macOS](#macos-363) · [Linux](#linux-251)
 - Web: [Web](#web-196)
 - Android: [Android](#android-361) · [HarmonyOS](#harmonyos-24) · [Android TV](#android-tv-210) · [Fire TV](#fire-tv-62)
 - Apple: [iOS](#ios-583) · [iPadOS](#ipados-443) · [tvOS](#tvos-258)
@@ -34,7 +34,7 @@ Every listed app grouped by the platform it runs on. Letters after a name show i
 
 **Companions:** [heldover](https://github.com/anthonyonazure/heldover) P · [HifiMule](https://github.com/HifiMule/HifiMule) J · [Plexito](https://github.com/salfab/Plexito) P · [Scyphomote](https://play.google.com/store/apps/details?id=com.eiffelbeef.scyphomote) J
 
-## macOS (362)
+## macOS (363)
 
 [Full macOS entries with tags and store links](platforms/macos.md)
 
@@ -44,7 +44,7 @@ Every listed app grouped by the platform it runs on. Letters after a name show i
 
 **Audiobooks, books and photos:** [Bardley](https://apps.apple.com/us/app/bardley/id6747647606) J · [Cosmic Comics](https://github.com/Nytuo/CosmicComics) J · [Foliofin](https://github.com/sanjjayrj/foliofin) J · [jellyblair](https://github.com/hmblair/jellyblair) J · [Libravia](https://github.com/schillt/libravia) J · [Nebula Reader](https://github.com/NotTimm/NebulaReader) J
 
-**Companions:** [alfred-plex](https://github.com/BenjaminOddou/alfred-plex) P · [Emby Companion](https://github.com/ffinly/emby-companion) E · [heldover](https://github.com/anthonyonazure/heldover) P · [HifiMule](https://github.com/HifiMule/HifiMule) J · [Scyphomote](https://play.google.com/store/apps/details?id=com.eiffelbeef.scyphomote) J
+**Companions:** [alfred-plex](https://github.com/BenjaminOddou/alfred-plex) P · [Emby Companion](https://github.com/ffinly/emby-companion) E · [heldover](https://github.com/anthonyonazure/heldover) P · [HifiMule](https://github.com/HifiMule/HifiMule) J · [Scyphomote](https://play.google.com/store/apps/details?id=com.eiffelbeef.scyphomote) J · [StreamBridge for Plex](https://streambridgeforplex.com/) P
 
 ## Linux (251)
 

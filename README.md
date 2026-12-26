@@ -1,7 +1,7 @@
 # Awesome Media Server Clients [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 Every app that plays from a [Plex](https://www.plex.tv/) [Jellyfin](https://jellyfin.org/) or [Emby](https://emby.media/)
-server. Phones TVs desktops browsers consoles and more. The list includes official apps and 1,810 third-party
+server. Phones TVs desktops browsers consoles and more. The list includes official apps and 1,811 third-party
 ones from polished store apps to small open-source projects.
 
 > **Want these apps to play straight from debrid or Usenet?** [rex](https://rex.debridmediamanager.com/) and [zurg](https://zurg.debridmediamanager.com/) are made by the team that keeps this list. [See what they do.](#from-the-maintainers)
@@ -1616,6 +1616,7 @@ These do not play media themselves. They control or manage a server or connect i
 - [plex-browser-card](https://github.com/stoffer123/plex-browser-card) - Home Assistant dashboard card for browsing the library. `Plex` · `Home Assistant` · `MIT`
 - [ricercar-plex](https://github.com/ricercar-player/ricercar-plex) - Plex source plugin for the ricercar bit-perfect music player. `Plex` · `Linux` · `MIT`
 - [squeeze-plex-hub](https://github.com/onmomo/squeeze-plex-hub) - Bridge that plays the music library on Lyrion (Logitech Media Server) players. `Plex` · `Other device` · `MIT`
+- [StreamBridge for Plex](https://streambridgeforplex.com/) - Native macOS app that adds movies and shows from Stremio catalogs and watchlists to your Plex library through a virtual drive. `Plex` `+Stremio addons` · `macOS` · `Freemium`
 - [stremio-jellyfin](https://github.com/akarazniewicz/stremio-jellyfin) - Stremio addon that puts your server's library into Stremio. `Jellyfin` `+Stremio addons` · `Web` · `Apache-2.0` `Stale 2024`
 - [Subfin](https://github.com/williamkray/subfin-plugin) - Server plugin that exposes an OpenSubsonic API so Subsonic music apps can connect. `Jellyfin` `+Subsonic` · `Web` · `MIT`
 - [XiaoEmby](https://github.com/backtracker/xiaoemby) - Self-hosted bridge that plays your Emby music on Xiaomi XiaoAi smart speakers by voice. `Emby` · `Other device` · `MIT`

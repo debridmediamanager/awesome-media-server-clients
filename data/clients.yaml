@@ -21853,6 +21853,20 @@
   long_tail: true
   distinct: true
 
+- name: Reel (Protagonist Labs)
+  url: https://protagonistlabs.app/reel/
+  servers: [plex, jellyfin, emby]
+  official: false
+  platforms: [windows]
+  category: admin
+  media: [video]
+  open_source: false
+  price: paid
+  status: active
+  status_year: 2026
+  description: Film and series organizer for local folders that imports and exports watched status.
+  notes: Not the GTK Reel (arsfeld/reel) or cj-vana/reel-client. No video player; opens films in the user's own. 14-day trial.
+
 - name: Reelay
   url: https://github.com/Midge-dev/reelay
   servers: [plex]

@@ -8,7 +8,7 @@ Every listed app grouped by the platform it runs on. Letters after a name show i
 
 ## Contents
 
-- Desktop: [Windows](#windows-301) · [macOS](#macos-362) · [Linux](#linux-251)
+- Desktop: [Windows](#windows-302) · [macOS](#macos-362) · [Linux](#linux-251)
 - Web: [Web](#web-196)
 - Android: [Android](#android-361) · [HarmonyOS](#harmonyos-24) · [Android TV](#android-tv-210) · [Fire TV](#fire-tv-62)
 - Apple: [iOS](#ios-583) · [iPadOS](#ipados-443) · [tvOS](#tvos-258)
@@ -22,7 +22,7 @@ Every listed app grouped by the platform it runs on. Letters after a name show i
 - Terminal: [CLI](#cli-76)
 - Other: [Windows Phone](#windows-phone-2) · [Symbian](#symbian-1) · [Sailfish OS](#sailfish-os-2) · [Ubuntu Touch](#ubuntu-touch-3) · [RISC OS](#risc-os-1) · [Classic Mac](#classic-mac-1) · [Discord](#discord-2) · [Home Assistant](#home-assistant-5) · [Other device](#other-device-29)
 
-## Windows (301)
+## Windows (302)
 
 [Full Windows entries with tags and store links](platforms/windows.md)
 
@@ -32,7 +32,7 @@ Every listed app grouped by the platform it runs on. Letters after a name show i
 
 **Audiobooks, books and photos:** [Cosmic Comics](https://github.com/Nytuo/CosmicComics) J · [Foliofin](https://github.com/sanjjayrj/foliofin) J · [Nebula Reader](https://github.com/NotTimm/NebulaReader) J
 
-**Companions:** [heldover](https://github.com/anthonyonazure/heldover) P · [HifiMule](https://github.com/HifiMule/HifiMule) J · [Plexito](https://github.com/salfab/Plexito) P · [Scyphomote](https://play.google.com/store/apps/details?id=com.eiffelbeef.scyphomote) J
+**Companions:** [heldover](https://github.com/anthonyonazure/heldover) P · [HifiMule](https://github.com/HifiMule/HifiMule) J · [Plexito](https://github.com/salfab/Plexito) P · [Reel (Protagonist Labs)](https://protagonistlabs.app/reel/) PJE · [Scyphomote](https://play.google.com/store/apps/details?id=com.eiffelbeef.scyphomote) J
 
 ## macOS (362)
 

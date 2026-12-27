@@ -5065,15 +5065,14 @@
   also: [other]
   official: false
   platforms: [macos]
-  category: admin
+  category: player
   media: [video]
-  open_source: true
-  license: other
+  open_source: false
   price: free
   status: active
   status_year: 2026
-  description: Library discovery app that hands playback to an external player and syncs watch progress.
-  notes: 'Discovery-first: checks the Emby library, plays externally with progress sync, handles MoviePilot subscriptions.'
+  description: Browse TMDB lists, spot missing episodes and play in-app, with Seerr requests and MoviePilot subscriptions.
+  notes: The Mac GitHub edition is free for personal, non-commercial use. It supports TMDB lists, Seerr requests, MoviePilot subscriptions and optional external players.
 
 - name: EmbyCon
   url: https://github.com/faush01/plugin.video.embycon

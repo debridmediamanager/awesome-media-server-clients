@@ -29,7 +29,6 @@ Every app in this list that runs on Web. That is 196 apps with 61 for Plex and 1
 - [CarPlayer](https://github.com/KamilDzierbicki/carplayer) - Proof-of-concept app for watching video in the car. `Jellyfin` · `Web` · `Open source` `Free` `Beta`
 - [Cast Rocket for Plex](https://github.com/ledge74/Cast-Rocket-for-Plex) - Cast bridge for Plex. `Plex` · `Web` · `Open source` `Stale 2015`
 - [Chudder](https://github.com/JenteJan/Chudder) - Opinionated fork of the Fladder Flutter client. `Jellyfin` · `Windows` `macOS` `Linux` `Web` `Android` `iOS` `Android TV` · `GPL-3.0` `Free`
-- [Cine](https://github.com/LK59/cine-app) - Netflix-style streaming web app for Jellyfin. `Jellyfin` · `Web` · `AGPL-3.0` `Free`
 - [Clipfin](https://github.com/Happyzippy/clipfin) - Jellyfin client for short clips. `Jellyfin` · `Web` · `Open source` `Free`
 - [DashStream](https://github.com/bierzelt-kind/dashstream) - Web player tuned for the Tesla in-car browser, for films from Jellyfin and audiobooks from Audiobookshelf. `Jellyfin` `+Audiobookshelf` · `Web` `Tesla` · `Open source` `Free`
 - [Embience](https://github.com/mps233/Embience) - Alternative web interface with danmaku comments. `Jellyfin` `Emby` · `Web` · `Open source`
@@ -83,6 +82,7 @@ Every app in this list that runs on Web. That is 196 apps with 61 for Plex and 1
 - [JellyWatchParty](https://github.com/TIGamingTV/JellyWatchParty) - Watch-party tool for synchronised Jellyfin playback. `Jellyfin` · `Web` · `MIT` `Free`
 - [kbaskar-media-flix](https://github.com/kbaskar-hub/kbaskar-media-flix) - TV-styled Jellyfin front end. `Jellyfin` · `Web` · `Open source` `Free`
 - [Lalea](https://lalea.app) - Browser player for language learning with dual subtitles (original plus translation). `Jellyfin` · `Web`
+- [Laterna](https://github.com/LK59/laterna) - Self-hosted web client that plays most original files, MKV included, in the browser without transcoding. `Jellyfin` · `Web` · `AGPL-3.0` `Free`
 - [Litefin](https://github.com/MoazSalem/litefin) - Lightweight client built for smart TVs, with desktop and web builds. `Jellyfin` `Emby` · `Windows` `macOS` `Linux` `Web` `Android TV` `Fire TV` `webOS` `Tizen` · `MPL-2.0` `Free`
 - [LumaFin](https://github.com/bagodees/LumaFin-AndroidTV) - Client for Android TV, Google TV and Fire TV. Its Tizen build ended in September 2026. `Jellyfin` · `Web` `Android` `Android TV` `Fire TV` `Tizen` · `GPL-2.0` `Free` · [Source](https://github.com/bagodees/LumaFin-Android) · [Source 2](https://github.com/bagodees/lumafin-web) · [Source 3](https://github.com/bagodees/LumaFin-Tizen)
 - [Lumen (Raulpergon310)](https://github.com/Raulpergon310/lumen) - Jellyfin client for Windows, Android TV and the browser. `Jellyfin` · `Windows` `Web` `Android TV` · `MIT` `Free`

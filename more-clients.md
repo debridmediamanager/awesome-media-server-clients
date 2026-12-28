@@ -281,7 +281,6 @@ Smaller Plex and Jellyfin and Emby clients. They live only on GitHub with no rel
 - [BookFreek](https://github.com/ChrisFinwall/BookFreek) - Mobile audiobook player. `Jellyfin` · `Web` · `Open source` `Free`
 - [capable](https://github.com/linktohack/capable) - Plex web client that always uses direct play, from 2017. `Plex` · `Web` · `Open source` `Free` `Stale 2017`
 - [CarPlayer](https://github.com/KamilDzierbicki/carplayer) - Proof-of-concept app for watching video in the car. `Jellyfin` · `Web` · `Open source` `Free` `Beta`
-- [Cine](https://github.com/LK59/cine-app) - Netflix-style streaming web app for Jellyfin. `Jellyfin` · `Web` · `AGPL-3.0` `Free`
 - [Clipfin](https://github.com/Happyzippy/clipfin) - Jellyfin client for short clips. `Jellyfin` · `Web` · `Open source` `Free`
 - [DashStream](https://github.com/bierzelt-kind/dashstream) - Web player tuned for the Tesla in-car browser, for films from Jellyfin and audiobooks from Audiobookshelf. `Jellyfin` `+Audiobookshelf` · `Web` `Tesla` · `Open source` `Free`
 - [egamipeaks/plexify](https://github.com/egamipeaks/plexify) - Spotify-style web app for Plex music. `Plex` · `Web` · `Open source` `Free`
@@ -313,6 +312,7 @@ Smaller Plex and Jellyfin and Emby clients. They live only on GitHub with no rel
 - [JellyTok](https://github.com/Mars160/jellytok) - Vertical short-video feed that plays Jellyfin clips TikTok-style. `Jellyfin` · `Web` · `Open source` `Free`
 - [JellyVision](https://github.com/dominique-debert/jellyvision-react) - React web client for Jellyfin. `Jellyfin` · `Web` · `Open source` `Free`
 - [kbaskar-media-flix](https://github.com/kbaskar-hub/kbaskar-media-flix) - TV-styled Jellyfin front end. `Jellyfin` · `Web` · `Open source` `Free`
+- [Laterna](https://github.com/LK59/laterna) - Self-hosted web client that plays most original files, MKV included, in the browser without transcoding. `Jellyfin` · `Web` · `AGPL-3.0` `Free`
 - [Lazuli](https://github.com/Eclypsed/Lazuli) - Work-in-progress music client that pulls from streaming services as well as Jellyfin. `Jellyfin` · `Web` · `Open source` `Free` `Stale 2025`
 - [LM Music](https://github.com/laomou/lm-music) - Browser-based music player. `Jellyfin` `+Subsonic` · `Web` · `Open source` `Free`
 - [Madari One](https://github.com/madari-media/one) - Open-source Jellyfin web client. `Jellyfin` · `Web` · `MIT` `Free` `Stale 2025`

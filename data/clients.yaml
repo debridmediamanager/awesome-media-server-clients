@@ -3248,22 +3248,6 @@
   status_year: 2026
   description: Opinionated fork of the Fladder Flutter client.
 
-- name: Cine
-  url: https://github.com/LK59/cine-app
-  servers: [jellyfin]
-  official: false
-  platforms: [web]
-  category: player
-  media: [video]
-  open_source: true
-  license: AGPL-3.0
-  price: free
-  status: active
-  status_year: 2026
-  aliases: [cine-app]
-  description: Netflix-style streaming web app for Jellyfin.
-  long_tail: true
-
 - name: CineDepth
   url: https://www.reddit.com/r/VisionPro/comments/1vhjxm1/cinedepth_my_2dto3d_video_app_now_supports/
   servers: [plex, jellyfin, emby]
@@ -13670,6 +13654,22 @@
   status_year: 2026
   description: Cover-art video library for collections on a NAS, media server or WebDAV, with no cloud or subscription.
   notes: by Jose Luis Lucio Gonzalez; Portuguese-language listing
+
+- name: Laterna
+  url: https://github.com/LK59/laterna
+  servers: [jellyfin]
+  official: false
+  platforms: [web]
+  category: player
+  media: [video]
+  open_source: true
+  license: AGPL-3.0
+  price: free
+  status: active
+  status_year: 2026
+  aliases: [Cine, CineApp, cine-app]
+  description: Self-hosted web client that plays most original files, MKV included, in the browser without transcoding.
+  long_tail: true
 
 - name: Lazuli
   url: https://github.com/Eclypsed/Lazuli

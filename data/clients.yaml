@@ -15728,19 +15728,20 @@
 - name: Momoka
   url: https://github.com/cudamin/Momoka
   links:
+    site: https://yuanshenqidon.dpdns.org
     msstore: https://apps.microsoft.com/detail/9NQJL7K0H8X0
-  servers: [plex, jellyfin, emby]
+  servers: [emby, jellyfin]
   also: [fnos]
   official: false
   platforms: [windows]
   category: player
-  media: [video]
+  media: [video, music]
   open_source: true
-  license: MIT
+  license: GPL-3.0
   price: free
   status: active
   status_year: 2026
-  description: WinUI media library client for Windows.
+  description: Native WinUI 3 client with libmpv playback, Anime4K shaders, danmaku and MoviePilot subscriptions.
   notes: Plex support is experimental and has not been tested against a real server.
 
 - name: MoodBX
